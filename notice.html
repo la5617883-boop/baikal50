@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f7">
+<title>须知：贝加尔湖50径 · 七屏看完 · 怪咖叔</title>
+<meta name="description" content="走贝加尔湖50径之前要知道的事：风险自担、线路可能临时关闭、绝大部分路段无信号、付款与退改、保险自备。七屏看完。">
+<meta name="keywords" content="贝加尔湖50径须知,贝加尔湖徒步风险,徒步付款退改,贝加尔湖徒步保险,国家公园通行许可">
+<meta name="author" content="怪咖叔">
+<meta property="og:title" content="须知：贝加尔湖50径 · 七屏看完">
+<meta property="og:description" content="风险、信号、付款退改、保险——出发前必须知道的七件事。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://baikal50.cn/notice.html">
+<meta property="og:image" content="https://baikal50.cn/map.png">
+<link rel="canonical" href="https://baikal50.cn/notice.html">
+<meta name="robots" content="index, follow">
+<style>
+:root{
+  --ink:#1a1a1a; --ink2:#555; --ink3:#999;
+  --paper:#faf9f7; --card:#fff; --line:#e8e6e1;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Segoe UI","Microsoft YaHei",sans-serif;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);-webkit-font-smoothing:antialiased}
+#deck{position:relative;width:100vw;height:100vh;height:100dvh;overflow:hidden}
+
+/* ===== 幻灯片（无动画） ===== */
+.slide{
+  position:absolute;inset:0;display:none;flex-direction:column;
+  justify-content:center;align-items:center;
+  padding:calc(7vh + 10px) 7vw calc(16vh + var(--safe-b));
+  overflow-y:auto;
+}
+.slide.on{display:flex}
+
+/* ===== 进度 ===== */
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:60}
+#ticks{position:fixed;top:0;left:0;right:0;height:2px;z-index:59;display:flex}
+#ticks i{flex:1;border-right:1px solid rgba(0,0,0,.06)}
+#ticks i:last-child{border:0}
+
+/* ===== 控件 ===== */
+#ctl{position:fixed;left:0;right:0;bottom:0;
+  padding:14px 20px calc(14px + var(--safe-b));
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--paper);z-index:55}
+#ctl button{
+  background:none;border:1px solid var(--line);color:var(--ink2);
+  font-size:12.5px;letter-spacing:1px;padding:10px 20px;border-radius:100px;
+  cursor:pointer;font-family:var(--sans);
+}
+#ctl button:disabled{opacity:.3;cursor:default}
+#num{font-size:11.5px;color:var(--ink3);letter-spacing:1.5px;
+  font-variant-numeric:tabular-nums}
+
+/* ===== 排版 ===== */
+.kicker{font-size:10px;letter-spacing:4px;color:var(--ink3);
+  margin-bottom:20px;text-transform:uppercase;text-align:center}
+h1{font-family:var(--serif);font-size:clamp(26px,8.4vw,40px);font-weight:600;
+  letter-spacing:1.5px;line-height:1.45;text-align:center}
+h2{font-family:var(--serif);font-size:clamp(19px,5.6vw,27px);font-weight:600;
+  letter-spacing:1px;line-height:1.5;text-align:center;margin-bottom:6px}
+.sub{font-size:clamp(12.5px,3.6vw,15px);color:var(--ink2);letter-spacing:.5px;
+  margin-top:16px;text-align:center;line-height:2}
+.hr{width:52px;height:1px;background:var(--ink);margin:28px auto}
+
+/* 条目卡 */
+.items{width:100%;max-width:340px;margin-top:24px;display:flex;flex-direction:column;gap:0}
+.it{padding:15px 0;border-bottom:1px solid var(--line)}
+.it:last-child{border-bottom:0}
+.it .t{font-size:14.5px;font-weight:600;line-height:1.5;letter-spacing:.2px}
+.it .d{font-size:12px;color:var(--ink2);margin-top:6px;line-height:1.85;letter-spacing:.2px}
+.it .d strong{font-weight:600;color:var(--ink)}
+
+/* 提示条 */
+.tip{margin-top:24px;font-size:clamp(11.5px,3.2vw,13px);color:var(--ink2);
+  letter-spacing:.3px;line-height:2;text-align:center;max-width:330px}
+.tip.warn{border-left:2px solid var(--ink);padding-left:14px;text-align:left}
+.tip strong{font-weight:600;color:var(--ink)}
+
+/* 大标语 */
+.big{font-family:var(--serif);font-size:clamp(21px,6.4vw,31px);font-weight:600;
+  letter-spacing:1px;line-height:1.6;text-align:center}
+
+/* 封面 / 结尾 */
+.cover{background:linear-gradient(165deg,#f5f3ef 0%,#e9e6e0 100%)}
+
+.cta{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;
+  padding:15px 34px;font-size:13px;letter-spacing:2px;border-radius:100px;
+  font-weight:600;margin-top:28px}
+.backlink{display:block;margin-top:14px;color:var(--ink3);font-size:11.5px;
+  letter-spacing:1.5px;text-decoration:none}
+
+#hint{position:fixed;left:0;right:0;bottom:calc(72px + var(--safe-b));
+  text-align:center;font-size:11px;color:var(--ink3);letter-spacing:2px;
+  z-index:54;pointer-events:none;display:none}
+#hint.show{display:block}
+
+@media (max-height:640px){
+  .slide{padding-top:calc(5vh + 10px)}
+  .it{padding:11px 0}
+  .tip{margin-top:18px}
+}
+@media (min-width:520px){
+  .items,.tip{max-width:400px}
+}
+</style>
+</head>
+<body>
+<div id="ticks"></div>
+<div id="bar"></div>
+<div id="deck">
+
+<!-- 1 封面 -->
+<section class="slide cover on">
+  <div class="kicker">Before you go</div>
+  <h1>走之前<br>需要知道的事</h1>
+  <div class="hr"></div>
+  <p class="sub">七屏，逐条看完<br>再决定要不要走</p>
+</section>
+
+<!-- 2 性质 -->
+<section class="slide">
+  <div class="kicker">性质</div>
+  <h2>这是自助式徒步</h2>
+  <p class="tip" style="margin-top:20px">不是旅行团，不是包价旅游，没有领队随行。</p>
+  <div class="items">
+    <div class="it">
+      <div class="t">参与者自愿参加，风险自担</div>
+      <div class="d">出发前需签署《风险告知与知情同意书》。路线、天气、体能与装备的判断由你本人负责。</div>
+    </div>
+    <div class="it">
+      <div class="t">我们不组队、不成团</div>
+      <div class="d">你按自己的时间和人数走。一个团一个方案，同行者共用。</div>
+    </div>
+    <div class="it">
+      <div class="t">远程协助，不在现场</div>
+      <div class="d">行前方案、许可办理协助、预订协助、途中语言与行程变动答疑。全程不在你身边。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 线路状况 -->
+<section class="slide">
+  <div class="kicker">线路</div>
+  <h2>可能临时关闭</h2>
+  <p class="tip warn" style="margin-top:20px">线路位于<strong>贝加尔国家公园</strong>内，可能因山火、大型动物出没等原因临时关闭。以公园管理机构最新消息为准。</p>
+  <div class="items">
+    <div class="it">
+      <div class="t">绝大部分路段没有手机信号</div>
+      <div class="d">只有个别点位有。出发前把行程告知家人。</div>
+    </div>
+    <div class="it">
+      <div class="t">中途退出</div>
+      <div class="d">可联系公园管理机构安排交通接出，费用个人承担。</div>
+    </div>
+    <div class="it">
+      <div class="t">进入需通行许可</div>
+      <div class="d">外国公民 700 ₽/人，一份许可 7 天有效。我们可以协助办理，费用你直接付给公园。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 费用与付方 -->
+<section class="slide">
+  <div class="kicker">钱</div>
+  <h2>谁付给谁</h2>
+  <div class="items">
+    <div class="it">
+      <div class="t">服务费：付给我们</div>
+      <div class="d">全程后勤服务包 <strong>1,200 元 / 团起</strong>。1–2 人 1,200，3–4 人 1,400，5–6 人 1,550，7 人以上每超 1 人加 60。</div>
+    </div>
+    <div class="it">
+      <div class="t">实际费用：直接付给俄方</div>
+      <div class="d">许可费、船票、房费、车费、机票——全部由你直接付给俄方或服务提供方。我们不经手资金、不代收代付、不垫资。</div>
+    </div>
+    <div class="it">
+      <div class="t">单项自选</div>
+      <div class="d">小程序内按项明码标价，单项支付。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 付款与退改 -->
+<section class="slide">
+  <div class="kicker">付款与退改</div>
+  <h2>什么时候付、能不能退</h2>
+  <div class="items">
+    <div class="it">
+      <div class="t">支付方式</div>
+      <div class="d">全程后勤服务包在<strong>服务开始前一次付清</strong>，微信或银行转账。单项自选在小程序内按项支付。</div>
+    </div>
+    <div class="it">
+      <div class="t">方案交付前取消</div>
+      <div class="d">全额退还 1,200 元。</div>
+    </div>
+    <div class="it">
+      <div class="t">方案交付后取消</div>
+      <div class="d">不予退还。</div>
+    </div>
+    <div class="it">
+      <div class="t">不可抗力</div>
+      <div class="d">因天气、政策等无法出行的，可协商顺延。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 保险 -->
+<section class="slide">
+  <div class="kicker">保险</div>
+  <h2 class="big">保险不含<br>请自己买</h2>
+  <p class="tip warn" style="margin-top:26px">我们的费用里<strong>不包含任何保险</strong>。</p>
+  <div class="items">
+    <div class="it">
+      <div class="t">建议购买</div>
+      <div class="d">含户外运动项目与紧急救援（医疗运送和送返）的境外旅行保险。</div>
+    </div>
+    <div class="it">
+      <div class="t">为什么自己买</div>
+      <div class="d">投保人与被保险人须一致，出险时由你本人理赔。我们代买无法建立保险利益。</div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 结尾 -->
+<section class="slide cover">
+  <div class="kicker">Continue</div>
+  <h2 style="font-size:clamp(20px,6vw,30px)">都清楚之后<br>再看怎么走</h2>
+  <div class="hr"></div>
+  <p class="sub">路线、抵达与交通、装备、服务说明<br>本站都有</p>
+  <a class="cta" href="/">回首页看全貌 →</a>
+  <a class="backlink" href="/logistics.html">只看服务说明</a>
+</section>
+
+</div>
+<div id="hint">左右滑动翻页</div>
+<div id="ctl">
+  <button id="btnPrev" disabled>←</button>
+  <span id="num">1 / 7</span>
+  <button id="btnNext">→</button>
+</div>
+
+<script>
+(function(){
+  var slides = [].slice.call(document.querySelectorAll('.slide'));
+  var total = slides.length, idx = 0;
+  var bar = document.getElementById('bar');
+  var num = document.getElementById('num');
+  var btnPrev = document.getElementById('btnPrev');
+  var btnNext = document.getElementById('btnNext');
+  var hint = document.getElementById('hint');
+
+  var ticks = document.getElementById('ticks');
+  for(var i=0;i<total;i++) ticks.appendChild(document.createElement('i'));
+
+  function render(i){
+    idx = Math.max(0, Math.min(total-1, i));
+    slides.forEach(function(s,k){ s.classList.toggle('on', k === idx); });
+    if(slides[idx]) slides[idx].scrollTop = 0;
+    bar.style.width = ((idx+1)/total*100) + '%';
+    num.textContent = (idx+1) + ' / ' + total;
+    btnPrev.disabled = (idx === 0);
+    btnNext.disabled = (idx === total-1);
+    if(idx === 0) hint.classList.add('show'); else hint.classList.remove('show');
+  }
+  function next(){ render(idx+1); }
+  function prev(){ render(idx-1); }
+
+  btnNext.onclick = next;
+  btnPrev.onclick = prev;
+
+  document.addEventListener('keydown', function(e){
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){ e.preventDefault(); next(); }
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){ e.preventDefault(); prev(); }
+  });
+
+  var sx=0, sy=0;
+  var deck = document.getElementById('deck');
+  deck.addEventListener('touchstart', function(e){
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+    hint.classList.remove('show');
+  }, {passive:true});
+  deck.addEventListener('touchend', function(e){
+    var dx = e.changedTouches[0].clientX - sx;
+    var dy = e.changedTouches[0].clientY - sy;
+    if(Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy)){ dx < 0 ? next() : prev(); }
+  }, {passive:true});
+
+  render(0);
+})();
+</script>
+</body>
+</html>

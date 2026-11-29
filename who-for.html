@@ -34,22 +34,14 @@ html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);
   justify-content:center;align-items:center;
   padding:calc(7vh + 10px) 7vw calc(16vh + var(--safe-b));
   opacity:0;transform:translateY(20px);
-  transition:opacity .5s cubic-bezier(.4,0,.2,1),transform .5s cubic-bezier(.4,0,.2,1);
+  
   pointer-events:none;overflow-y:auto;
 }
 .slide.on{opacity:1;transform:translateY(0);pointer-events:auto}
-.slide.on > *{animation:rise .6s cubic-bezier(.4,0,.2,1) both}
-.slide.on > *:nth-child(1){animation-delay:.05s}
-.slide.on > *:nth-child(2){animation-delay:.14s}
-.slide.on > *:nth-child(3){animation-delay:.23s}
-.slide.on > *:nth-child(4){animation-delay:.32s}
-.slide.on > *:nth-child(5){animation-delay:.41s}
-.slide.on > *:nth-child(6){animation-delay:.50s}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 
 /* ===== 进度 ===== */
 #bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;
-  transition:width .5s cubic-bezier(.4,0,.2,1);z-index:60}
+  z-index:60}
 #ticks{position:fixed;top:0;left:0;right:0;height:2px;z-index:59;display:flex}
 #ticks i{flex:1;border-right:1px solid rgba(0,0,0,.06)}
 #ticks i:last-child{border:0}
@@ -62,7 +54,7 @@ html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);
 #ctl button{
   background:none;border:1px solid var(--line);color:var(--ink2);
   font-size:12.5px;letter-spacing:1px;padding:10px 20px;border-radius:100px;
-  cursor:pointer;font-family:var(--sans);transition:.22s;
+  cursor:pointer;font-family:var(--sans);
 }
 #ctl button:active{transform:scale(.95)}
 #ctl button:disabled{opacity:.3;cursor:default}
@@ -127,7 +119,7 @@ h2{font-family:var(--serif);font-size:clamp(19px,5.6vw,27px);font-weight:600;
 /* 翻页提示 */
 #hint{position:fixed;left:0;right:0;bottom:calc(72px + var(--safe-b));
   text-align:center;font-size:11px;color:var(--ink3);letter-spacing:2px;
-  opacity:0;transition:opacity .4s;z-index:54;pointer-events:none}
+  opacity:1;z-index:54;pointer-events:none}
 #hint.show{opacity:1}
 
 @media (max-height:640px){
