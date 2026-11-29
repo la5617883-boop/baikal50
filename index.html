@@ -337,6 +337,32 @@
 /* 小节标题价格样式 */
 h3 .h3-price{font-family:var(--sans);font-size:.72em;font-weight:400;
   letter-spacing:1px;color:var(--ink-3);margin-left:12px}
+
+    /* 适合谁：两列对照 */
+    .fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:6px 0 4px}
+    .fit-col .fit-head{font-size:12.5px;letter-spacing:2px;color:var(--ink-3);
+        padding-bottom:7px;border-bottom:1px solid var(--line);margin-bottom:9px}
+    .fit-col ul{list-style:none;padding:0;margin:0}
+    .fit-col li{font-size:13.5px;line-height:1.65;padding:4px 0 4px 13px;
+        position:relative;color:var(--ink-2)}
+    .fit-col li::before{content:"";position:absolute;left:0;top:12px;
+        width:4px;height:4px;border-radius:50%;background:var(--ink-3)}
+    .fit-col:first-child li::before{background:var(--ink)}
+
+    /* 须知：紧凑定义列表 */
+    .notice-list{margin:6px 0 4px;display:grid;
+        grid-template-columns:auto 1fr;gap:8px 16px;align-items:baseline}
+    .notice-list dt{font-size:12.5px;letter-spacing:1px;color:var(--ink-3);white-space:nowrap}
+    .notice-list dd{margin:0;font-size:13.5px;line-height:1.7;color:var(--ink-2)}
+
+    @media (max-width:520px){
+        .fit-grid{gap:16px}
+        .fit-col li{font-size:12.5px}
+        .notice-list{grid-template-columns:1fr;gap:2px}
+        .notice-list dt{margin-top:8px;color:var(--ink-3)}
+        .notice-list dt:first-of-type{margin-top:0}
+        .notice-list dd{font-size:12.5px;line-height:1.65}
+    }
 </style>
 <script type="application/ld+json">
 {
@@ -850,19 +876,6 @@ var _hmt = _hmt || [];
   </div>
 </a>
 
-<h2>适合谁</h2>
-
-<a href="/who-for.html" class="poster-card" aria-label="看适合谁动画">
-  <div class="poster-img">
-    <img src="/who-for-poster.jpg" alt="这条路适合谁" width="375" height="500" loading="lazy" />
-  </div>
-  <div class="poster-meta">
-    <strong>六屏，逐条自测</strong>
-    <span>背得动吗 · 能断网吗 · 要的是安静吗</span>
-    <em>看完自己判断 · 6 屏</em>
-  </div>
-</a>
-
 <h2>抵达与交通</h2>
 <p>从北京出发，五段路走完再回到伊尔库茨克。所有费用自行支付。</p>
 <table>
@@ -880,8 +893,68 @@ var _hmt = _hmt || [];
 </table>
 <p class="small">三个最容易踩的坑：16:00 落地赶不上当天末班公交；6 月和 9 月每周一、周四区间船不发；大戈洛车次少，错过要包车。</p>
 
+<h2>两套走法</h2>
+<p>徒步本身三天，从利斯特维扬卡进山后分成两套，差别只在晚上睡在哪里。</p>
+<table>
+<thead>
+<tr><th></th><th>方案一 · 重装扎营</th><th>方案二 · 轻装住屋</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>每日里程</strong></td><td>16 + 18 + 16 公里</td><td>19 + 14 + 17 公里</td></tr>
+<tr><td><strong>第一晚</strong></td><td>黑谷营地（自带帐篷）</td><td>大科特村（床位）</td></tr>
+<tr><td><strong>第二晚</strong></td><td>大卡季利内角 2 号营地（自带帐篷）</td><td>卡季利内哨所（简易床位）</td></tr>
+<tr><td><strong>背什么</strong></td><td>帐篷、睡袋、防潮垫、炉具全背</td><td>不背帐篷睡袋防潮垫，炉具仍要带</td></tr>
+<tr><td><strong>适合</strong></td><td>有重装经验，想省钱</td><td>不想背帐篷，能接受青旅式床位</td></tr>
+</tbody>
+</table>
+<p class="small">两套起终点一致，都从利斯特维扬卡到大戈洛。详细逐段说明见 <a class="inline" href="/plans.html">两套走法</a>。</p>
+
+<h2>装备</h2>
+<ul>
+<li><strong>背负</strong>：登山包 50—70L（重装，建议带防雨罩）</li>
+<li><strong>露营</strong>：帐篷（三季帐即可）、睡袋（舒适温标 ≤5℃）、防潮垫</li>
+<li><strong>衣物</strong>：冲锋衣裤、保暖层（抓绒/羽绒）、速干内衣 2 套、徒步裤、防水登山鞋、羊毛袜 2 双以上、遮阳帽 + 保暖帽、手套</li>
+<li><strong>配件</strong>：登山杖 1 对、头灯 + 备用电池、水具 2—3L、炉头 + 套锅 + 餐具</li>
+<li><strong>其他</strong>：防晒霜、墨镜、个人急救包、垃圾袋、充电宝</li>
+</ul>
+<p class="small">气罐在伊尔库茨克当地购买（不可上飞机），行前方案里会写明在哪买、买什么规格。帐篷/睡袋等大件可代为协调租赁，费用个人承担。</p>
+<p><img alt="西伯利亚荒野 · 河谷" src="valley.jpg" /></p>
+<p><em>西伯利亚 · 荒野</em></p>
+<hr />
+<h2>适合谁</h2>
+<div class="fit-grid">
+  <div class="fit-col">
+    <div class="fit-head">适合</div>
+    <ul>
+      <li>有过负重徒步经历</li>
+      <li>厌倦了国内线路的拥挤</li>
+      <li>不需要网红打卡点</li>
+      <li>想彻底断几天网</li>
+    </ul>
+  </div>
+  <div class="fit-col">
+    <div class="fit-head">不适合</div>
+    <ul>
+      <li>第一次出境徒步</li>
+      <li>完全没有负重经历</li>
+      <li>要有人全程陪着走</li>
+      <li>要酒店、热水澡、随时能叫车</li>
+    </ul>
+  </div>
+</div>
+
+<h2>须知</h2>
+<dl class="notice-list">
+  <dt>性质</dt><dd>自助式徒步，参与者自愿参加、风险自担，出发前签署《风险告知与知情同意书》</dd>
+  <dt>线路</dt><dd>可能因山火、大型动物出没临时关闭，以公园官网为准；绝大部分路段无手机信号；中途退出联系公园安排交通，费用自担</dd>
+  <dt>付款</dt><dd>全程后勤服务包 1,200 元 / 团起，服务开始前一次付清；单项自选在小程序内按项支付</dd>
+  <dt>退改</dt><dd>方案交付前取消全额退还；交付后取消不予退还；不可抗力可协商顺延</dd>
+  <dt>保险</dt><dd><strong>不含</strong>。建议自行购买含户外运动与紧急救援的境外旅行保险</dd>
+</dl>
+
 <h2>服务</h2>
 
+<p class="lead" style="margin:0 0 18px;color:var(--ink-2)"><strong>看完上面这些，如果你觉得功课太多、语言又不通，下面这部分是替你把杂事办掉的。</strong></p>
 <h3>全程后勤服务包<span class="h3-price">1,200 元 / 团起</span></h3>
 <p class="lead" style="margin:8px 0 10px;"><strong>你负责诗和远方，我们负责柴米油盐。</strong></p>
 <p>远程协助，<strong>不含现场带队</strong>。行前方案、许可办理协助、住宿与车船票及接送机协助预订、语音咨询、途中远程协助——把杂事办掉，路你自己走。</p>
@@ -903,31 +976,6 @@ var _hmt = _hmt || [];
 <p style="margin:10px 0 8px;"><img alt="西岸50径徒步助手 · 微信小程序码" src="/miniprogram-qr.png" width="180" height="180" loading="lazy" style="border:1px solid var(--line);box-shadow:0 2px 12px rgba(0,0,0,0.06);" /></p>
 
 <hr />
-<h2>装备</h2>
-<ul>
-<li><strong>背负</strong>：登山包 50—70L（重装，建议带防雨罩）</li>
-<li><strong>露营</strong>：帐篷（三季帐即可）、睡袋（舒适温标 ≤5℃）、防潮垫</li>
-<li><strong>衣物</strong>：冲锋衣裤、保暖层（抓绒/羽绒）、速干内衣 2 套、徒步裤、防水登山鞋、羊毛袜 2 双以上、遮阳帽 + 保暖帽、手套</li>
-<li><strong>配件</strong>：登山杖 1 对、头灯 + 备用电池、水具 2—3L、炉头 + 套锅 + 餐具</li>
-<li><strong>其他</strong>：防晒霜、墨镜、个人急救包、垃圾袋、充电宝</li>
-</ul>
-<p class="small">气罐在伊尔库茨克当地购买（不可上飞机），行前方案里会写明在哪买、买什么规格。帐篷/睡袋等大件可代为协调租赁，费用个人承担。</p>
-<p><img alt="西伯利亚荒野 · 河谷" src="valley.jpg" /></p>
-<p><em>西伯利亚 · 荒野</em></p>
-<hr />
-<h2>须知</h2>
-
-<a href="/notice.html" class="poster-card" aria-label="看须知七屏">
-  <div class="poster-img">
-    <img src="/notice-poster.jpg" alt="走之前需要知道的事" width="375" height="500" loading="lazy" />
-  </div>
-  <div class="poster-meta">
-    <strong>七屏，出发前必看</strong>
-    <span>风险自担 · 不成团 · 线路可能关闭 · 无信号 · 付款退改 · 保险自备</span>
-    <em>7 屏 · 自己翻页</em>
-  </div>
-</a>
-
 <h2>联系</h2>
 <ul>
 <li><strong>电话 / 短信：</strong> 18618375879</li>
