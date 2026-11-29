@@ -366,11 +366,14 @@ h3 .h3-price{font-family:var(--sans);font-size:.72em;font-weight:400;
         .notice-list dd{font-size:12.5px;line-height:1.7;margin-top:4px}
     }
 
-    /* 3D 地形视窗 */
-    .terrain-box{margin:16px 0 8px;border:1px solid var(--line);
-        border-radius:8px;overflow:hidden;background:var(--card)}
-    .terrain-box iframe{display:block;width:100%;height:420px;border:0}
-    @media (max-width:600px){ .terrain-box iframe{height:300px} }
+    /* 3D 地形：直接铺开显示 */
+    .terrain-full{margin:18px 0 10px;border:1px solid var(--line);
+        border-radius:8px;overflow:hidden;background:#07090c}
+    .terrain-full iframe{display:block;width:100%;height:min(78vh, 720px);border:0}
+    @media (max-width:600px){
+        .terrain-full{margin:14px 0 8px;border-radius:6px}
+        .terrain-full iframe{height:min(68vh, 520px)}
+    }
 
     /* 行程规划器表单 */
     .plan-form{margin:14px 0 8px;display:flex;flex-direction:column;gap:14px}
@@ -921,11 +924,11 @@ var _hmt = _hmt || [];
 </a>
 
 <h2>3D 地形</h2>
-<p>沿 2026 年 5 月实测 GPX 轨迹生成的立体地形，可以拖动旋转，看清六条沟的起伏与湖岸的走势。</p>
-<div class="terrain-box">
-  <iframe src="/route-3d.html" loading="lazy" title="贝加尔湖50径 3D 地形" scrolling="no"></iframe>
+<p>沿 2026 年 5 月实测 GPX 轨迹生成的立体地形。单指拖动旋转，双指缩放，底部进度条沿轨迹推进。</p>
+<div class="terrain-full">
+  <iframe src="/route-3d.html" loading="lazy" title="贝加尔湖50径 3D 地形" scrolling="no" allowfullscreen></iframe>
 </div>
-<p class="small">海拔 452–869 米 · 累计爬升约 2,432 米 · <a class="inline" href="/route-3d.html">全屏查看 3D 地形</a></p>
+<p class="small">海拔 452–869 米 · 累计爬升约 2,432 米 · 轨迹累计 45.8 公里 · <a class="inline" href="/route-3d.html">单独打开</a></p>
 
 <h2>通行与许可</h2>
 
