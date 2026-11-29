@@ -413,6 +413,25 @@ h3 .h3-price{font-family:var(--sans);font-size:.72em;font-weight:400;
         .lake-figure{margin:24px 0 28px}
         .lake-figure figcaption{font-size:10.5px;letter-spacing:1px}
     }
+
+    /* 谁在做 */
+    .who-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 4px}
+    .who-card{display:block;padding:18px 17px;border:1px solid var(--line);
+        border-radius:6px;background:var(--card);text-decoration:none;
+        color:inherit;transition:border-color .2s}
+    .who-card:hover{border-color:var(--ink-3)}
+    .who-card .wc-name{font-family:var(--serif);font-size:17px;font-weight:600;
+        letter-spacing:1px;color:var(--ink)}
+    .who-card .wc-role{font-size:11px;letter-spacing:1.6px;color:var(--ink-3);
+        margin-top:5px}
+    .who-card .wc-desc{font-size:12.5px;line-height:1.75;color:var(--ink-2);
+        margin-top:10px}
+    @media (max-width:600px){
+        .who-grid{grid-template-columns:1fr;gap:10px}
+        .who-card{padding:15px 15px}
+        .who-card .wc-name{font-size:16px}
+        .who-card .wc-desc{font-size:12px}
+    }
 </style>
 <script type="application/ld+json">
 {
@@ -1002,6 +1021,20 @@ var _hmt = _hmt || [];
   <dt>退改</dt><dd>方案交付前取消全额退还；交付后取消不予退还；不可抗力可协商顺延</dd>
   <dt>保险</dt><dd><strong>不含</strong>。建议自行购买含户外运动与紧急救援的境外旅行保险</dd>
 </dl>
+
+<h2>谁在做</h2>
+<div class="who-grid">
+  <a class="who-card" href="/about.html">
+    <div class="wc-name">怪咖叔</div>
+    <div class="wc-role">线路推广顾问</div>
+    <div class="wc-desc">行前方案设计、途中远程协助、许可与预订协调</div>
+  </a>
+  <a class="who-card" href="/baogang.html">
+    <div class="wc-name">包刚</div>
+    <div class="wc-role">线路推广顾问</div>
+    <div class="wc-desc">精通俄语，远程翻译与俄方沟通协调</div>
+  </a>
+</div>
 
 <h2>行程规划器</h2>
 <p>按你的天数和体能算出分段里程、每日营地与时间窗口。</p>
