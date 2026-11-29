@@ -397,6 +397,25 @@ h3 .h3-price{font-family:var(--sans);font-size:.72em;font-weight:400;
         .pf-opts button.pf{font-size:12px;padding:6px 12px}
         .pf-result{font-size:12.5px;padding:12px 13px}
     }
+
+    /* 服务节前的顾虑清单 */
+    .worry-intro{margin:0 0 26px;padding:18px 20px;border-left:2px solid var(--ink);
+        background:var(--card)}
+    .worry-intro .wi-lead{font-size:13.5px;color:var(--ink-2);letter-spacing:.3px;
+        line-height:1.9;margin-bottom:12px}
+    .worry-intro .wi-list{list-style:none;padding:0;margin:0 0 12px}
+    .worry-intro .wi-list li{font-size:13px;line-height:2.05;color:var(--ink-2);
+        padding-left:15px;position:relative;letter-spacing:.2px}
+    .worry-intro .wi-list li::before{content:"—";position:absolute;left:0;
+        color:var(--ink-3);font-size:12px}
+    .worry-intro .wi-foot{font-size:13.5px;color:var(--ink);font-weight:600;
+        letter-spacing:.3px;line-height:1.9}
+    @media (max-width:600px){
+        .worry-intro{padding:15px 16px;margin-bottom:22px}
+        .worry-intro .wi-lead{font-size:13px}
+        .worry-intro .wi-list li{font-size:12.5px;line-height:2}
+        .worry-intro .wi-foot{font-size:13px}
+    }
 </style>
 <script type="application/ld+json">
 {
@@ -942,7 +961,20 @@ var _hmt = _hmt || [];
 
 <h2>服务</h2>
 
-<p class="lead" style="margin:0 0 18px;color:var(--ink-2)"><strong>看完上面这些，如果你觉得功课太多、语言又不通，下面这部分是替你把杂事办掉的。</strong></p>
+<div class="worry-intro">
+<p class="wi-lead">看完上面这些，如果你也在想这些事——</p>
+<ul class="wi-list">
+<li>俄语不通，遇到事怕没人帮</li>
+<li>想轻装走全程，怕没地方住</li>
+<li>不知道车怎么接，怕错过了点儿</li>
+<li>担心出现意外，不知如何处理</li>
+<li>想找可靠的向导带，又担心人不靠谱</li>
+<li>看周围所有人，都像是在害朕……</li>
+</ul>
+<p class="wi-foot">下面这部分，就是替你把杂事办掉。</p>
+</div>
+
+
 <h3>全程后勤服务包<span class="h3-price">1,200 元 / 团起</span></h3>
 <p class="lead" style="margin:8px 0 10px;"><strong>你负责诗和远方，我们负责柴米油盐。</strong></p>
 <p>远程协助，<strong>不含现场带队</strong>。行前方案、许可办理协助、住宿与车船票及接送机协助预订、语音咨询、途中远程协助——把杂事办掉，剩下的时间和注意力留给路上的风景。</p>
