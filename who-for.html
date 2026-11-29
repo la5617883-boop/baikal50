@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f7">
+<title>适合谁：贝加尔湖50径 · 六屏自测 · 怪咖叔</title>
+<meta name="description" content="贝加尔湖50径适合谁？六屏逐条自测：有没有负重徒步经验、能不能接受几天没信号、是不是想要一条安静的路。不适合的也说清楚。">
+<meta name="keywords" content="贝加尔湖50径适合谁,贝加尔湖徒步难度,贝加尔湖50径体能要求,重装徒步经验,大贝加尔步道">
+<meta name="author" content="怪咖叔">
+<meta property="og:title" content="适合谁：贝加尔湖50径 · 六屏自测">
+<meta property="og:description" content="六屏看完，自己判断这条路适不适合你。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://baikal50.cn/who-for.html">
+<meta property="og:image" content="https://baikal50.cn/map.png">
+<link rel="canonical" href="https://baikal50.cn/who-for.html">
+<meta name="robots" content="index, follow">
+<style>
+:root{
+  --ink:#1a1a1a; --ink2:#555; --ink3:#999;
+  --paper:#faf9f7; --card:#fff; --line:#e8e6e1;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Segoe UI","Microsoft YaHei",sans-serif;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);-webkit-font-smoothing:antialiased}
+#deck{position:relative;width:100vw;height:100vh;height:100dvh;overflow:hidden}
+
+/* ===== 幻灯片 ===== */
+.slide{
+  position:absolute;inset:0;display:flex;flex-direction:column;
+  justify-content:center;align-items:center;
+  padding:calc(7vh + 10px) 7vw calc(16vh + var(--safe-b));
+  opacity:0;transform:translateY(20px);
+  transition:opacity .5s cubic-bezier(.4,0,.2,1),transform .5s cubic-bezier(.4,0,.2,1);
+  pointer-events:none;overflow-y:auto;
+}
+.slide.on{opacity:1;transform:translateY(0);pointer-events:auto}
+.slide.on > *{animation:rise .6s cubic-bezier(.4,0,.2,1) both}
+.slide.on > *:nth-child(1){animation-delay:.05s}
+.slide.on > *:nth-child(2){animation-delay:.14s}
+.slide.on > *:nth-child(3){animation-delay:.23s}
+.slide.on > *:nth-child(4){animation-delay:.32s}
+.slide.on > *:nth-child(5){animation-delay:.41s}
+.slide.on > *:nth-child(6){animation-delay:.50s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+
+/* ===== 进度 ===== */
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;
+  transition:width .5s cubic-bezier(.4,0,.2,1);z-index:60}
+#ticks{position:fixed;top:0;left:0;right:0;height:2px;z-index:59;display:flex}
+#ticks i{flex:1;border-right:1px solid rgba(0,0,0,.06)}
+#ticks i:last-child{border:0}
+
+/* ===== 控件（无自动播放） ===== */
+#ctl{position:fixed;left:0;right:0;bottom:0;
+  padding:14px 20px calc(14px + var(--safe-b));
+  display:flex;align-items:center;justify-content:space-between;
+  background:linear-gradient(to top,var(--paper) 60%,rgba(250,249,247,0));z-index:55}
+#ctl button{
+  background:none;border:1px solid var(--line);color:var(--ink2);
+  font-size:12.5px;letter-spacing:1px;padding:10px 20px;border-radius:100px;
+  cursor:pointer;font-family:var(--sans);transition:.22s;
+}
+#ctl button:active{transform:scale(.95)}
+#ctl button:disabled{opacity:.3;cursor:default}
+#num{font-size:11.5px;color:var(--ink3);letter-spacing:1.5px;
+  font-variant-numeric:tabular-nums}
+
+/* ===== 排版 ===== */
+.kicker{font-size:10px;letter-spacing:4px;color:var(--ink3);
+  margin-bottom:20px;text-transform:uppercase;text-align:center}
+h1{font-family:var(--serif);font-size:clamp(26px,8.4vw,40px);font-weight:600;
+  letter-spacing:1.5px;line-height:1.45;text-align:center}
+h2{font-family:var(--serif);font-size:clamp(19px,5.6vw,27px);font-weight:600;
+  letter-spacing:1px;line-height:1.5;text-align:center;margin-bottom:6px}
+.sub{font-size:clamp(12.5px,3.6vw,15px);color:var(--ink2);letter-spacing:.5px;
+  margin-top:16px;text-align:center;line-height:2}
+.hr{width:52px;height:1px;background:var(--ink);margin:28px auto}
+
+/* 判断卡 */
+.verdict{width:100%;max-width:340px;margin-top:26px;display:flex;flex-direction:column;gap:12px}
+.vcard{background:var(--card);border:1px solid var(--line);padding:17px 18px;
+  display:flex;gap:14px;align-items:flex-start}
+.vcard .mark{flex:0 0 22px;font-size:16px;line-height:1.5;color:var(--ink3);text-align:center}
+.vcard.yes{border-left:2px solid var(--ink)}
+.vcard.yes .mark{color:var(--ink)}
+.vcard.no{border-left:2px solid var(--line)}
+.vcard .txt{flex:1;min-width:0}
+.vcard .t{font-size:14.5px;font-weight:600;line-height:1.5;letter-spacing:.2px}
+.vcard .d{font-size:12px;color:var(--ink2);margin-top:6px;line-height:1.85;letter-spacing:.2px}
+
+/* 自测项 */
+.quiz{width:100%;max-width:340px;margin-top:24px;display:flex;flex-direction:column;gap:0}
+.q{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+.q:last-child{border-bottom:0}
+.q .n{flex:0 0 20px;font-family:var(--serif);font-size:14px;color:var(--ink3);line-height:1.6}
+.q .body{flex:1;min-width:0}
+.q .qt{font-size:14px;font-weight:600;line-height:1.55}
+.q .qa{font-size:12px;color:var(--ink3);margin-top:5px;line-height:1.8}
+
+/* 数字 */
+.bignum{font-family:var(--serif);font-size:clamp(52px,17vw,90px);font-weight:600;
+  line-height:.95;letter-spacing:-2px;text-align:center}
+.bignum small{font-size:.24em;letter-spacing:2px;color:var(--ink3);
+  margin-left:8px;font-family:var(--sans);font-weight:400}
+
+/* 提示 */
+.tip{margin-top:26px;font-size:clamp(11.5px,3.2vw,13px);color:var(--ink2);
+  letter-spacing:.3px;line-height:2;text-align:center;max-width:330px}
+.tip strong{font-weight:600;color:var(--ink)}
+.tip.warn{border-left:2px solid var(--ink);padding-left:14px;text-align:left}
+
+/* 封面 / 结尾 */
+.cover{background:linear-gradient(165deg,#f5f3ef 0%,#e9e6e0 100%)}
+
+/* 按钮 */
+.cta{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;
+  padding:15px 34px;font-size:13px;letter-spacing:2px;border-radius:100px;
+  font-weight:600;margin-top:32px}
+.cta:active{transform:scale(.97)}
+.backlink{display:block;margin-top:18px;color:var(--ink3);font-size:11.5px;
+  letter-spacing:1.5px;text-decoration:none}
+
+/* 翻页提示 */
+#hint{position:fixed;left:0;right:0;bottom:calc(72px + var(--safe-b));
+  text-align:center;font-size:11px;color:var(--ink3);letter-spacing:2px;
+  opacity:0;transition:opacity .4s;z-index:54;pointer-events:none}
+#hint.show{opacity:1}
+
+@media (max-height:640px){
+  .slide{padding-top:calc(5vh + 10px)}
+  .vcard{padding:13px 14px}
+  .q{padding:12px 0}
+  .tip{margin-top:18px}
+}
+@media (min-width:520px){
+  .verdict,.quiz,.tip{max-width:400px}
+}
+</style>
+</head>
+<body>
+<div id="ticks"></div>
+<div id="bar"></div>
+<div id="deck">
+
+<!-- 1 封面 -->
+<section class="slide cover on">
+  <div class="kicker">Who is it for</div>
+  <h1>这条路<br>适合谁</h1>
+  <div class="hr"></div>
+  <p class="sub">六屏，逐条自测<br>看完自己判断</p>
+</section>
+
+<!-- 2 一句话判断 -->
+<section class="slide">
+  <div class="kicker">先说结论</div>
+  <h2>适不适合，看三件事</h2>
+  <div class="verdict">
+    <div class="vcard yes">
+      <div class="mark">01</div>
+      <div class="txt"><div class="t">背得动、走得动</div><div class="d">三天负重徒步，每天 16–18 公里，累计爬升 2,433 米</div></div>
+    </div>
+    <div class="vcard yes">
+      <div class="mark">02</div>
+      <div class="txt"><div class="t">能接受几天没信号</div><div class="d">绝大部分路段无手机信号，只有个别点位有</div></div>
+    </div>
+    <div class="vcard yes">
+      <div class="mark">03</div>
+      <div class="txt"><div class="t">要的是安静，不是打卡</div><div class="d">没有商业街、没有网红点，风景是湖水、森林、悬崖</div></div>
+    </div>
+  </div>
+  <p class="tip">三条都点头，往下看<br>任何一条不行，这条路大概不适合你</p>
+</section>
+
+<!-- 3 适合 -->
+<section class="slide">
+  <div class="kicker">适合</div>
+  <h2>如果你是这样的人</h2>
+  <div class="verdict">
+    <div class="vcard yes">
+      <div class="mark">✓</div>
+      <div class="txt"><div class="t">有过负重徒步经历</div><div class="d">重装背帐篷睡袋，或轻装背 30–40 升走三天，都行</div></div>
+    </div>
+    <div class="vcard yes">
+      <div class="mark">✓</div>
+      <div class="txt"><div class="t">厌倦了国内线路的拥挤</div><div class="d">不想再走人挤人的成熟景区路线</div></div>
+    </div>
+    <div class="vcard yes">
+      <div class="mark">✓</div>
+      <div class="txt"><div class="t">不需要网红打卡点</div><div class="d">想要一段完整的、属于自己的徒步经历</div></div>
+    </div>
+    <div class="vcard yes">
+      <div class="mark">✓</div>
+      <div class="txt"><div class="t">想彻底断几天网</div><div class="d">只走路、扎营、看湖，不被消息和电话打断</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 不适合 -->
+<section class="slide">
+  <div class="kicker">不适合</div>
+  <h2>如果你期待的是这些<br>请三思</h2>
+  <div class="verdict">
+    <div class="vcard no">
+      <div class="mark">✕</div>
+      <div class="txt"><div class="t">第一次出境徒步</div><div class="d">建议先走一条国内两天的重装线，再考虑这条</div></div>
+    </div>
+    <div class="vcard no">
+      <div class="mark">✕</div>
+      <div class="txt"><div class="t">完全没有负重经历</div><div class="d">三天下坡对膝盖压力大，没背过包容易出问题</div></div>
+    </div>
+    <div class="vcard no">
+      <div class="mark">✕</div>
+      <div class="txt"><div class="t">要有人全程陪着走</div><div class="d">我们不带队。需要人陪走，得自己找当地向导</div></div>
+    </div>
+    <div class="vcard no">
+      <div class="mark">✕</div>
+      <div class="txt"><div class="t">要酒店、要热水澡、要随时能叫车</div><div class="d">这条线大部分时间是野外，营地自己扎</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 自测六问 -->
+<section class="slide">
+  <div class="kicker">自测</div>
+  <h2>六个问题</h2>
+  <div class="quiz" style="margin-top:18px">
+    <div class="q" style="padding:11px 0"><div class="n">一</div><div class="body"><div class="qt">背过 10 公斤以上的包走过一整天吗？</div><div class="qa">没有的话，先在本地试一次</div></div></div>
+    <div class="q" style="padding:11px 0"><div class="n">二</div><div class="body"><div class="qt">连续三天徒步，膝盖受得了吗？</div><div class="qa">有旧伤要准备登山杖和护膝</div></div></div>
+    <div class="q" style="padding:11px 0"><div class="n">三</div><div class="body"><div class="qt">能在没有信号的野外待三天吗？</div><div class="qa">出发前告知家人行程</div></div></div>
+    <div class="q" style="padding:11px 0"><div class="n">四</div><div class="body"><div class="qt">会自己扎帐篷、用炉头做饭吗？</div><div class="qa">轻装也一样，三餐仍在途中做</div></div></div>
+    <div class="q" style="padding:11px 0"><div class="n">五</div><div class="body"><div class="qt">语言不通时，能自己想办法吗？</div><div class="qa">沿线基本无英语环境</div></div></div>
+    <div class="q" style="padding:11px 0;border-bottom:0"><div class="n">六</div><div class="body"><div class="qt">行程全要自己安排，能接受吗？</div><div class="qa">我们卖的是行前方案与远程协助</div></div></div>
+  </div>
+</section>
+
+<!-- 6 结尾 -->
+<section class="slide cover">
+  <div class="kicker">Continue</div>
+  <h2 style="font-size:clamp(20px,6vw,30px)">剩下的事<br>自己查还是找人办</h2>
+  <div class="hr"></div>
+  <p class="sub">路线、许可、交通、装备——本站都有<br>想省下这几周的功课，也可以找我们</p>
+  <a class="cta" href="/logistics.html" style="margin-top:26px">看服务说明 →</a>
+  <a class="backlink" href="/" style="margin-top:14px">回首页</a>
+</section>
+
+</div>
+
+<div id="hint">左右滑动翻页</div>
+<div id="ctl">
+  <button id="btnPrev" disabled>←</button>
+  <span id="num">1 / 6</span>
+  <button id="btnNext">→</button>
+</div>
+
+<script>
+(function(){
+  var slides = [].slice.call(document.querySelectorAll('.slide'));
+  var total = slides.length;
+  var idx = 0;
+
+  var bar = document.getElementById('bar');
+  var num = document.getElementById('num');
+  var btnPrev = document.getElementById('btnPrev');
+  var btnNext = document.getElementById('btnNext');
+  var hint = document.getElementById('hint');
+
+  // 刻度
+  var ticks = document.getElementById('ticks');
+  for(var i=0;i<total;i++) ticks.appendChild(document.createElement('i'));
+
+  function render(i){
+    idx = Math.max(0, Math.min(total-1, i));
+    slides.forEach(function(s, k){ s.classList.toggle('on', k === idx); });
+    if(slides[idx]) slides[idx].scrollTop = 0;
+    bar.style.width = ((idx+1)/total*100) + '%';
+    num.textContent = (idx+1) + ' / ' + total;
+    btnPrev.disabled = (idx === 0);
+    btnNext.disabled = (idx === total-1);
+    // 首次进入提示
+    if(idx === 0) setTimeout(function(){ hint.classList.add('show'); }, 800);
+    else hint.classList.remove('show');
+  }
+
+  function next(){ render(idx+1); }
+  function prev(){ render(idx-1); }
+
+  btnNext.onclick = next;
+  btnPrev.onclick = prev;
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown'){ e.preventDefault(); next(); }
+    if(e.key === 'ArrowLeft' || e.key === 'PageUp'){ e.preventDefault(); prev(); }
+  });
+
+  var sx = 0, sy = 0;
+  var deck = document.getElementById('deck');
+  deck.addEventListener('touchstart', function(e){
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+    hint.classList.remove('show');
+  }, {passive:true});
+  deck.addEventListener('touchend', function(e){
+    var dx = e.changedTouches[0].clientX - sx;
+    var dy = e.changedTouches[0].clientY - sy;
+    if(Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy)){
+      dx < 0 ? next() : prev();
+    }
+  }, {passive:true});
+
+  render(0);
+})();
+</script>
+</body>
+</html>
