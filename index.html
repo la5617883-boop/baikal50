@@ -363,6 +363,35 @@ h3 .h3-price{font-family:var(--sans);font-size:.72em;font-weight:400;
         .notice-list dt:first-of-type{margin-top:0}
         .notice-list dd{font-size:12.5px;line-height:1.65}
     }
+
+    /* 3D 地形视窗 */
+    .terrain-box{margin:16px 0 8px;border:1px solid var(--line);
+        border-radius:8px;overflow:hidden;background:var(--card)}
+    .terrain-box iframe{display:block;width:100%;height:420px;border:0}
+    @media (max-width:600px){ .terrain-box iframe{height:300px} }
+
+    /* 行程规划器表单 */
+    .plan-form{margin:14px 0 8px;display:flex;flex-direction:column;gap:14px}
+    .pf-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    .pf-row label{font-size:12.5px;letter-spacing:1px;color:var(--ink-3);
+        min-width:76px;flex:0 0 auto}
+    .pf-opts{display:flex;gap:8px;flex-wrap:wrap}
+    .pf-opts button.pf{
+        font-family:var(--sans);font-size:12.5px;letter-spacing:.5px;
+        padding:7px 15px;border:1px solid var(--line);border-radius:100px;
+        background:transparent;color:var(--ink-2);cursor:pointer;
+        transition:border-color .2s,background .2s,color .2s}
+    .pf-opts button.pf:hover{border-color:var(--ink-3)}
+    .pf-opts button.pf.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+    .pf-result{margin-top:6px;padding:14px 16px;border-left:2px solid var(--ink);
+        background:var(--card);font-size:13px;line-height:1.9;color:var(--ink-2)}
+    .pf-result b{color:var(--ink);font-weight:600}
+    @media (max-width:600px){
+        .pf-row{gap:8px}
+        .pf-row label{min-width:100%;font-size:12px}
+        .pf-opts button.pf{font-size:12px;padding:6px 12px}
+        .pf-result{font-size:12.5px;padding:12px 13px}
+    }
 </style>
 <script type="application/ld+json">
 {
@@ -876,6 +905,34 @@ var _hmt = _hmt || [];
   </div>
 </a>
 
+<h2>路线详情</h2>
+<dl class="notice-list">
+  <dt>起终点</dt><dd>利斯特维扬卡（Листвянка） → 大戈洛（Большое Голоустное），途经大科特、斯克佩瑞尔悬崖、鬼桥</dd>
+  <dt>路面</dt><dd>土路、碎石路、岩岸、森林小径、崖壁栈道</dd>
+  <dt>落差</dt><dd>累计爬升约 2,432 米，最高点约 869 米；第一天初始段爬升较大，第二天仅斯克佩瑞尔悬崖段有爬升</dd>
+  <dt>危险路段</dt><dd>斯克佩瑞尔悬崖横切段、鬼桥栈道（恐高者慎入）</dd>
+  <dt>补给</dt><dd>沿途仅大科特村有有限补给；餐食自己准备，气罐在伊尔库茨克当地买；营地可烧热水，生活用水取贝加尔湖水</dd>
+  <dt>通信</dt><dd>绝大部分路段无信号，仅个别点位有；无信号段建议自备卫星通讯设备</dd>
+</dl>
+<p class="small">完整路线详解、GPX 实测轨迹与地形剖面见 <a class="inline" href="/route.html">路线详情</a> · <a class="inline" href="/track.html">GPX 轨迹下载</a></p>
+
+<h2>3D 地形</h2>
+<p>沿 2026 年 5 月实测 GPX 轨迹生成的立体地形，可以拖动旋转，看清六条沟的起伏与湖岸的走势。</p>
+<div class="terrain-box">
+  <iframe src="/route-3d.html" loading="lazy" title="贝加尔湖50径 3D 地形" scrolling="no"></iframe>
+</div>
+<p class="small">海拔 452–869 米 · 累计爬升约 2,432 米 · <a class="inline" href="/route-3d.html">全屏查看 3D 地形</a></p>
+
+<h2>通行与许可</h2>
+<dl class="notice-list">
+  <dt>要不要办</dt><dd>要。线路绝大部分在贝加尔国家公园（Прибайкальский национальный парк）范围内，进去必须有通行许可</dd>
+  <dt>多少钱</dt><dd>外国公民 700 ₽/人，俄公民 350 ₽/人；一份许可 7 天有效，覆盖全程</dd>
+  <dt>在哪办</dt><dd>ФГБУ «Заповедное Прибайкалье» 官方渠道；可以自己办，我们提供办理协助，费用你直接付给公园</dd>
+  <dt>提前多久</dt><dd>建议出行前 1–2 个月，旺季（6–9 月）更早</dd>
+  <dt>检查站</dt><dd>大科特附近有查验点，需随身携带护照与许可</dd>
+</dl>
+<p class="small">申请流程、所需材料、七个常见问题见 <a class="inline" href="/permit.html">通行与许可须知</a> · 公园官网 <a class="inline" href="https://baikal-1.ru/" target="_blank" rel="noopener">baikal-1.ru</a></p>
+
 <h2>抵达与交通</h2>
 <p>从北京出发，五段路走完再回到伊尔库茨克。所有费用自行支付。</p>
 <table>
@@ -891,6 +948,17 @@ var _hmt = _hmt || [];
 <tr><td><strong>通行许可</strong></td><td>外国公民 700 ₽/人，一份 7 天有效；我们可以协助办理，费用直接付给公园</td></tr>
 </tbody>
 </table>
+<p style="margin-top:20px"><strong>国内飞伊尔库茨克常用航班</strong></p>
+<table>
+<thead><tr><th>出发地</th><th>航班 / 班期</th><th>时长</th></tr></thead>
+<tbody>
+<tr><td><strong>北京</strong></td><td>CA869 / CA870，每周多班</td><td>约 3 小时</td></tr>
+<tr><td><strong>上海</strong></td><td>经北京或莫斯科中转</td><td>6 小时以上</td></tr>
+<tr><td><strong>广州 / 深圳</strong></td><td>经北京中转</td><td>7 小时以上</td></tr>
+</tbody>
+</table>
+<p class="small">冬春航季班期会调整，出发前查最新时刻 · <a class="inline" href="/flights-ikt.html">完整航班表</a></p>
+
 <p class="small">三个最容易踩的坑：16:00 落地赶不上当天末班公交；6 月和 9 月每周一、周四区间船不发；大戈洛车次少，错过要包车。</p>
 
 <h2>两套走法</h2>
@@ -943,15 +1011,6 @@ var _hmt = _hmt || [];
   </div>
 </div>
 
-<h2>须知</h2>
-<dl class="notice-list">
-  <dt>服务性质</dt><dd>行前咨询与远程协助。行前方案、许可办理协助、预订协助、途中答疑</dd>
-  <dt>线路</dt><dd>可能因山火、大型动物出没临时关闭，以公园官网为准；绝大部分路段无手机信号；中途退出可联系公园安排交通接出</dd>
-  <dt>付款</dt><dd>全程后勤服务包 1,200 元 / 团起，服务开始前一次付清；单项自选在小程序内按项支付</dd>
-  <dt>退改</dt><dd>方案交付前取消全额退还；交付后取消不予退还；不可抗力可协商顺延</dd>
-  <dt>保险</dt><dd><strong>不含</strong>。建议自行购买含户外运动与紧急救援的境外旅行保险</dd>
-</dl>
-
 <h2>服务</h2>
 
 <p class="lead" style="margin:0 0 18px;color:var(--ink-2)"><strong>看完上面这些，如果你觉得功课太多、语言又不通，下面这部分是替你把杂事办掉的。</strong></p>
@@ -976,6 +1035,42 @@ var _hmt = _hmt || [];
 <p style="margin:10px 0 8px;"><img alt="西岸50径徒步助手 · 微信小程序码" src="/miniprogram-qr.png" width="180" height="180" loading="lazy" style="border:1px solid var(--line);box-shadow:0 2px 12px rgba(0,0,0,0.06);" /></p>
 
 <hr />
+<dl class="notice-list" style="margin-top:20px">
+  <dt>付款</dt><dd>全程后勤服务包 1,200 元 / 团起，服务开始前一次付清；单项自选在小程序内按项支付</dd>
+  <dt>退改</dt><dd>方案交付前取消全额退还；交付后取消不予退还；不可抗力可协商顺延</dd>
+  <dt>保险</dt><dd><strong>不含</strong>。建议自行购买含户外运动与紧急救援的境外旅行保险</dd>
+</dl>
+
+<h2>行程规划器</h2>
+<p>按你的天数和体能算出分段里程、每日营地与时间窗口。</p>
+<div class="plan-form">
+  <div class="pf-row">
+    <label>走几天</label>
+    <div class="pf-opts" data-key="days">
+      <button type="button" class="pf on" data-v="3">3 天</button>
+      <button type="button" class="pf" data-v="4">4 天</button>
+    </div>
+  </div>
+  <div class="pf-row">
+    <label>重装还是轻装</label>
+    <div class="pf-opts" data-key="style">
+      <button type="button" class="pf on" data-v="heavy">重装扎营</button>
+      <button type="button" class="pf" data-v="light">轻装住屋</button>
+    </div>
+  </div>
+  <div class="pf-row">
+    <label>几个人</label>
+    <div class="pf-opts" data-key="persons">
+      <button type="button" class="pf on" data-v="1">1 人</button>
+      <button type="button" class="pf" data-v="2">2 人</button>
+      <button type="button" class="pf" data-v="4">3–4 人</button>
+      <button type="button" class="pf" data-v="6">5–6 人</button>
+    </div>
+  </div>
+  <div class="pf-result" id="pfResult"></div>
+</div>
+<p class="small">完整版还能按月份、体能、许可算出时间窗口 → <a class="inline" href="/planner.html">打开行程规划器</a></p>
+
 <h2>联系</h2>
 <ul>
 <li><strong>电话 / 短信：</strong> 18618375879</li>
@@ -993,44 +1088,16 @@ var _hmt = _hmt || [];
 <blockquote>
 <p><em>西伯利亚荒野不跟你商量。但敢走进它的人，走出去后跟走进去的不会是同一个人。</em></p>
 </blockquote>
-<h2 style="margin-top:52px;">相关</h2>
-<h3>线路</h3>
-<ul>
-<li><a class="inline" href="/route.html">路线详情</a>——分段说明、营地、地形</li>
-<li><a class="inline" href="/flights-ikt.html">国内飞伊尔库茨克航班表</a>——各城市直飞与中转</li>
-<li><a class="inline" href="/permit.html">通行与许可须知</a>——哪些路段要许可、怎么办</li>
-<li><a class="inline" href="/track.html">GPX 实测轨迹</a>——离线导航用</li>
-<li><a class="inline" href="/route-3d.html">3D 地形</a>——拖动着六条沟</li>
-<li><a class="inline" href="/guide.html">徒步攻略</a>——季节、签证、装备</li>
-<li><a class="inline" href="/planner.html">行程规划器</a>——按月份、天数、体能算出分段</li>
-</ul>
-<h3>服务</h3>
-<ul>
-<li><a class="inline" href="/logistics.html">全程后勤服务包</a>——1,200 元/团起，远程协助</li>
-<li>微信小程序「西岸50径徒步助手」——离线可查的时刻表、许可、装备</li>
-</ul>
-<h3>背景</h3>
+<h2>背景</h2>
 <ul>
 <li><a class="inline" href="/about.html">关于怪咖叔</a>——我是谁、为什么做这条线</li>
-<li><a class="inline" href="/who.html">谁在做贝加尔湖50径</a>——这条线是怎么被推起来的</li>
-<li><a class="inline" href="/reviews.html">客人反馈</a>——实测记录与客人原话</li>
-<li><a class="inline" href="/compare.html">全球路线对比</a>——与 ABC、环勃朗峰比</li>
 <li><a class="inline" href="/history.html">贝加尔湖史地</a>——十二月党人与伊尔库茨克</li>
 </ul>
 
-<p style="margin:12px 0 0;display:flex;justify-content:center;align-items:center;gap:20px;flex-wrap:wrap;">
-<picture><source srcset="/badge-medal-ring-web.webp" type="image/webp" /><img alt="贝加尔湖50径纪念章 · 大贝加尔步道" src="/badge-medal-ring-web.png" width="144" height="144" style="border:0;box-shadow:none;margin:0;" /></picture>
-<picture><source srcset="/badge-20-web.webp" type="image/webp" /><img alt="贝加尔湖50径纪念章" src="/badge-20-web.png" width="144" height="144" style="border:0;box-shadow:none;margin:0;" /></picture>
-</p>
-
     </div>
-
-    <footer><span style="letter-spacing:2px;">贝加尔湖50径 推广人 · <a href="https://baikal50.cn/about.html" style="color:inherit;text-decoration:none;">怪咖叔</a></span>        <br /><p class="copyright" id="baikal50-copyright"><a href="/license.html" style="color:inherit;text-decoration-color:#767c78;text-underline-offset:3px;">使用条款</a>　© 2025 贝加尔湖50径 · baikal50.cn　保留所有权利。欢迎个人非商业使用（导航、行程参考、引用转载须注明来源 baikal50.cn）；商业使用须事先获得书面许可。</p>
-    <p class="small" style="margin-top:8px;color:#767c78">本站使用百度统计，仅记录访问量与来源，不收集个人信息。</p>
-</footer>
-
 </div>
-    <script src="/ambience.js" defer></script>
+
+<script src="/ambience.js" defer></script>
 <!-- 贝加尔湖50径 · AI 替身（小熊浮动入口 + 弹窗） -->
 <style>
 /* 小熊会走动：外层负责水平位移，内层负责步伐颠动与转身 */
@@ -1250,5 +1317,49 @@ var _hmt = _hmt || [];
 })();
 </script>
 
+
+<script>
+(function(){
+  var form = document.querySelector('.plan-form');
+  if(!form) return;
+  var state = {days:'3', style:'heavy', persons:'1'};
+
+  var DATA = {
+    '3-heavy': {km:'16 + 18 + 16', total:'约 50 公里',
+      camps:'黑谷营地 / 大卡季利内角 2 号营地（自带帐篷）'},
+    '3-light': {km:'19 + 14 + 17', total:'约 50 公里',
+      camps:'大科特村（床位）/ 卡季利内哨所（简易床位）'},
+    '4-heavy': {km:'16 + 8 + 9 + 17', total:'约 50 公里',
+      camps:'黑谷 / 大科特 / 大卡季利内角（自带帐篷）'},
+    '4-light': {km:'16 + 8 + 9 + 17', total:'约 50 公里',
+      camps:'大科特 / 大卡季利内角（床位为主）'}
+  };
+  var PRICE = {'1':[1200,1200],'2':[1200,1200],'4':[1400,1400],'6':[1550,1550]};
+
+  function render(){
+    var key = state.days + '-' + state.style;
+    var d = DATA[key] || DATA['3-heavy'];
+    var pr = PRICE[state.persons] || PRICE['1'];
+    var personTxt = {'1':'1 人','2':'2 人','4':'3–4 人','6':'5–6 人'}[state.persons];
+    document.getElementById('pfResult').innerHTML =
+      '<b>' + d.total + '</b>　分段 ' + d.km + ' 公里<br>' +
+      '过夜：' + d.camps + '<br>' +
+      '人数 ' + personTxt + '　服务包 <b>' + pr[0].toLocaleString() + ' 元 / 团起</b>';
+  }
+
+  form.querySelectorAll('.pf-opts').forEach(function(group){
+    var k = group.getAttribute('data-key');
+    group.querySelectorAll('button.pf').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        group.querySelectorAll('button.pf').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on');
+        state[k] = btn.getAttribute('data-v');
+        render();
+      });
+    });
+  });
+  render();
+})();
+</script>
 </body>
 </html>
