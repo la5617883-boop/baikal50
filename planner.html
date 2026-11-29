@@ -18,8 +18,8 @@
     <meta name="twitter:image" content="https://baikal50.cn/map.png">
 <style>
 :root{
-  --ink:#1a1a1a; --ink-2:#555; --ink-3:#999;
-  --paper:#faf9f7; --card:#fff; --line:#e8e6e1; --line-strong:#1a1a1a;
+  --ink: #0c100f; --ink-2: #3d4441; --ink-3: #767c78;
+  --paper: #f4f4f1; --card:#fbfbf9; --line: #dcded9; --line-strong: #0c100f;
   --warn-bg:#fdf6e8; --warn-line:#e6c98a;
   --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
   --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Segoe UI","Microsoft YaHei",sans-serif;
@@ -46,11 +46,11 @@ em{color:var(--ink-2)}
 .opt input{position:absolute;opacity:0;width:0;height:0}
 .opt span{display:inline-block;padding:9px 16px;border:1px solid var(--line);background:var(--card);
   font-size:.92em;cursor:pointer;user-select:none;transition:.15s}
-.opt input:checked+span{border-color:var(--line-strong);background:var(--ink);color:#fff}
+.opt input:checked+span{border-color:var(--line-strong);background:var(--ink);color:#fbfbf9}
 .opt input:focus-visible+span{outline:2px solid var(--ink-3);outline-offset:2px}
 
 .btn{display:inline-block;width:100%;padding:15px;margin-top:10px;border:1px solid var(--line-strong);
-  background:var(--ink);color:#fff;font-size:1em;font-family:var(--sans);cursor:pointer;transition:.15s}
+  background:var(--ink);color:#fbfbf9;font-size:1em;font-family:var(--sans);cursor:pointer;transition:.15s}
 .btn:hover{background:#333}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.ghost:hover{background:#f0eeea}
@@ -296,7 +296,7 @@ var _hmt = _hmt || [];
 
 <footer>
     里程与爬升按实测轨迹计算，实际行走受季节、水位和绕行影响。季节与许可信息仅供规划参考，以国家公园与官方发布为准。
-    <p class="small" style="margin-top:8px;color:#999">本站使用百度统计，仅记录访问量与来源，不收集个人信息。</p>
+    <p class="small" style="margin-top:8px;color:#767c78">本站使用百度统计，仅记录访问量与来源，不收集个人信息。</p>
 </footer>
 
 </div>
@@ -457,60 +457,60 @@ var _hmt = _hmt || [];
     var g2=cv.getContext("2d"); g2.scale(dpr,dpr);
 
     // 背景
-    g2.fillStyle="#faf9f7"; g2.fillRect(0,0,W,H);
+    g2.fillStyle="#f4f4f1"; g2.fillRect(0,0,W,H);
     // 顶部
-    g2.fillStyle="#1a1a1a";
+    g2.fillStyle="#0c100f";
     g2.font='600 46px "Noto Serif SC","Songti SC",serif';
     g2.fillText("贝加尔湖50径 · 我的行程", pad, pad+40);
     g2.font='400 24px "PingFang SC",sans-serif';
-    g2.fillStyle="#555";
+    g2.fillStyle="#3d4441";
     var sub = MONTH[m].t + "　·　" + (d==="A" ? "重装扎营 三天" : "轻装住屋 三天");
     g2.fillText(sub, pad, pad+92);
 
     // 分隔线
-    g2.strokeStyle="#e8e6e1"; g2.lineWidth=2;
+    g2.strokeStyle="#dcded9"; g2.lineWidth=2;
     g2.beginPath(); g2.moveTo(pad, pad+126); g2.lineTo(W-pad, pad+126); g2.stroke();
 
     // 每日
     var y=pad+186;
     rows.forEach(function(r){
-      g2.fillStyle="#1a1a1a";
+      g2.fillStyle="#0c100f";
       g2.font='600 30px "PingFang SC",sans-serif';
       g2.fillText(r.n, pad, y);
       g2.font='700 30px "PingFang SC",sans-serif';
       var w=g2.measureText(r.n).width;
       g2.font='400 26px "PingFang SC",sans-serif';
-      g2.fillStyle="#555"; g2.fillText(r.h, pad + w + 22, y);
+      g2.fillStyle="#3d4441"; g2.fillText(r.h, pad + w + 22, y);
       if(r.c){
-        g2.fillStyle="#999"; g2.font='400 24px "PingFang SC",sans-serif';
+        g2.fillStyle="#767c78"; g2.font='400 24px "PingFang SC",sans-serif';
         var cw=g2.measureText(r.c).width;
         g2.fillText(r.c, W-pad-cw, y);
       }
-      g2.fillStyle="#1a1a1a";
+      g2.fillStyle="#0c100f";
       g2.font='400 28px "PingFang SC",sans-serif';
       g2.fillText(r.r, pad, y+44);
-      g2.fillStyle="#555";
+      g2.fillStyle="#3d4441";
       g2.font='400 24px "PingFang SC",sans-serif';
       g2.fillText(r.v, pad, y+84);
-      g2.strokeStyle="#e8e6e1";
+      g2.strokeStyle="#dcded9";
       g2.beginPath(); g2.moveTo(pad, y+112); g2.lineTo(W-pad, y+112); g2.stroke();
       y+=150;
     });
 
     // 合计
     var totD=0; groups.forEach(function(g){totD+=segAgg(g[0],g[1]).dist;});
-    g2.fillStyle="#1a1a1a";
+    g2.fillStyle="#0c100f";
     g2.font='600 30px "PingFang SC",sans-serif';
     g2.fillText("合计 "+Math.round(totD*10)/10+" km　·　累计爬升 2432 m　·　海拔 452–869 m", pad, y+50);
 
     // 页脚
     var by=H-96;
-    g2.strokeStyle="#1a1a1a"; g2.lineWidth=2;
+    g2.strokeStyle="#0c100f"; g2.lineWidth=2;
     g2.beginPath(); g2.moveTo(pad, by-40); g2.lineTo(W-pad, by-40); g2.stroke();
-    g2.fillStyle="#1a1a1a";
+    g2.fillStyle="#0c100f";
     g2.font='600 28px "PingFang SC",sans-serif';
     g2.fillText("baikal50.cn", pad, by+4);
-    g2.fillStyle="#999";
+    g2.fillStyle="#767c78";
     g2.font='400 22px "PingFang SC",sans-serif';
     g2.fillText("怪咖叔 · 贝加尔湖西岸徒步", pad, by+44);
     return cv;
@@ -532,8 +532,8 @@ var _hmt = _hmt || [];
 </script>
 </body>
 </html>  .field select{width:100%;max-width:340px;padding:10px 12px;font-size:15px;font-family:inherit;
-    background:#fff;border:1px solid var(--line);color:var(--ink);appearance:none;
-    background-image:linear-gradient(45deg,transparent 50%,#999 50%),linear-gradient(135deg,#999 50%,transparent 50%);
+    background:#fbfbf9;border:1px solid var(--line);color:var(--ink);appearance:none;
+    background-image:linear-gradient(45deg,transparent 50%,#767c78 50%),linear-gradient(135deg,#767c78 50%,transparent 50%);
     background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px,5px 5px;background-repeat:no-repeat}
   .field select:focus{outline:none;border-color:var(--ink)}
 
