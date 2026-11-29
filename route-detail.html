@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f4f4f1">
+<title>路线详情：贝加尔湖50径 · 七屏看完 · 怪咖叔</title>
+<meta name="description" content="贝加尔湖50径路线详情：利斯特维扬卡到大戈洛 45.8 公里，起终点、路面、落差、危险路段、补给与通信。七屏看完。">
+<meta name="keywords" content="贝加尔湖50径路线,路线详情,45.8公里,斯克佩瑞尔悬崖,鬼桥,危险路段,补给点,手机信号">
+<meta name="author" content="怪咖叔">
+<link rel="canonical" href="https://baikal50.cn/route-detail.html">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="路线详情：贝加尔湖50径 · 七屏看完 · 怪咖叔">
+<meta property="og:description" content="贝加尔湖50径路线详情：利斯特维扬卡到大戈洛 45.8 公里，起终点、路面、落差、危险路段、补给与通信。七屏看完。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://baikal50.cn/route-detail.html">
+<style>
+:root{
+  --ink:#0c100f; --ink-2:#3d4441; --ink-3:#767c78;
+  --paper:#f4f4f1; --card:#fbfbf9; --line:#dcded9; --line-strong:#0c100f;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Segoe UI","Microsoft YaHei",sans-serif;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);-webkit-font-smoothing:antialiased}
+#deck{position:relative;width:100vw;height:100vh;height:100dvh;overflow:hidden}
+
+.slide{position:absolute;inset:0;display:none;flex-direction:column;
+  justify-content:center;align-items:center;
+  padding:calc(6vh + 8px) 6.5vw calc(14vh + var(--safe-b));overflow-y:auto}
+.slide.on{display:flex}
+
+#bar{position:fixed;top:0;left:0;height:2px;background:var(--ink);width:0;z-index:60}
+#ticks{position:fixed;top:0;left:0;right:0;height:2px;z-index:59;display:flex}
+#ticks i{flex:1;border-right:1px solid rgba(0,0,0,.06)}
+#ticks i:last-child{border:0}
+
+#ctl{position:fixed;left:0;right:0;bottom:0;
+  padding:12px 18px calc(12px + var(--safe-b));
+  display:flex;align-items:center;justify-content:space-between;
+  background:var(--paper);z-index:55}
+#ctl button{background:none;border:1px solid var(--line);color:var(--ink-2);
+  font-size:12px;letter-spacing:1px;padding:9px 18px;border-radius:100px;
+  cursor:pointer;font-family:var(--sans)}
+#ctl button:disabled{opacity:.3}
+#num{font-size:11px;color:var(--ink-3);letter-spacing:1.5px;font-variant-numeric:tabular-nums}
+
+.kicker{font-size:9.5px;letter-spacing:4px;color:var(--ink-3);
+  margin-bottom:16px;text-transform:uppercase;text-align:center}
+h1{font-family:var(--serif);font-size:clamp(24px,7.8vw,36px);font-weight:600;
+  letter-spacing:1.2px;line-height:1.45;text-align:center}
+h2{font-family:var(--serif);font-size:clamp(18px,5.2vw,25px);font-weight:600;
+  letter-spacing:.8px;line-height:1.45;text-align:center;margin-bottom:4px}
+.sub{font-size:clamp(12px,3.4vw,14px);color:var(--ink-2);letter-spacing:.4px;
+  margin-top:14px;text-align:center;line-height:1.95}
+.hr{width:46px;height:1px;background:var(--ink);margin:22px auto}
+
+/* 条目 */
+.items{width:100%;max-width:360px;margin-top:16px}
+.it{padding:11px 0;border-bottom:1px solid var(--line)}
+.it:last-child{border-bottom:0}
+.it .t{font-size:14px;font-weight:600;line-height:1.45;letter-spacing:.2px}
+.it .d{font-size:12px;color:var(--ink-2);margin-top:5px;line-height:1.75;letter-spacing:.2px}
+.it .d strong{font-weight:600;color:var(--ink)}
+
+/* 定义行（紧凑） */
+.dl{width:100%;max-width:360px;margin-top:14px}
+.dl .row{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);
+  align-items:baseline}
+.dl .row:last-child{border-bottom:0}
+.dl .k{flex:0 0 76px;font-size:11.5px;letter-spacing:1px;color:var(--ink-3);
+  font-weight:600}
+.dl .v{flex:1;font-size:13px;line-height:1.7;color:var(--ink-2)}
+.dl .v strong{font-weight:600;color:var(--ink)}
+
+/* 表格 */
+table{width:100%;max-width:360px;border-collapse:collapse;margin-top:14px;
+  font-size:12.5px}
+th{text-align:left;font-weight:600;font-size:11px;letter-spacing:1px;
+  color:var(--ink-3);padding:7px 8px 7px 0;border-bottom:1px solid var(--line-strong)}
+td{padding:9px 8px 9px 0;border-bottom:1px solid var(--line);
+  color:var(--ink-2);line-height:1.6;vertical-align:top}
+td strong{color:var(--ink);font-weight:600}
+tr:last-child td{border-bottom:0}
+
+.big{font-family:var(--serif);font-size:clamp(30px,9vw,48px);font-weight:600;
+  line-height:1.15;letter-spacing:-1px;text-align:center}
+.big small{font-size:.3em;letter-spacing:2px;color:var(--ink-3);
+  margin-left:7px;font-family:var(--sans);font-weight:400}
+
+.tip{margin-top:18px;font-size:12px;color:var(--ink-2);letter-spacing:.2px;
+  line-height:1.85;text-align:center;max-width:340px}
+.tip strong{font-weight:600;color:var(--ink)}
+
+.cover{background:linear-gradient(165deg,#f7f7f4 0%,#e9e8e3 100%)}
+.cta{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;
+  padding:13px 30px;font-size:12.5px;letter-spacing:2px;border-radius:100px;
+  font-weight:600;margin-top:24px}
+.backlink{display:block;margin-top:12px;color:var(--ink-3);font-size:11px;
+  letter-spacing:1.5px;text-decoration:none}
+
+#iframeBox{width:100%;max-width:420px;height:100%;min-height:300px;
+  border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-top:12px}
+#iframeBox iframe{width:100%;height:100%;border:0;display:block}
+
+#hint{position:fixed;left:0;right:0;bottom:calc(62px + var(--safe-b));
+  text-align:center;font-size:10.5px;color:var(--ink-3);letter-spacing:2px;
+  z-index:54;pointer-events:none;display:none}
+#hint.show{display:block}
+
+@media (max-height:640px){
+  .slide{padding-top:calc(4vh + 8px)}
+  .it{padding:8px 0}
+  .dl .row{padding:7px 0}
+}
+@media (min-width:620px){
+  .items,.dl,table,.tip{max-width:440px}
+}
+</style>
+</head>
+<body>
+<div id="ticks"></div>
+<div id="bar"></div>
+<div id="deck">
+<section class="slide cover on">
+  <div class="kicker">Route detail</div>
+  <h1>路线详情</h1>
+  <div class="hr"></div>
+  <p class="sub">利斯特维扬卡 → 大戈洛<br>45.8 公里 · 三天</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">基本</div>
+  <h2>这是一条什么路</h2>
+  <div class="dl">
+    <div class="row"><div class="k">起终点</div><div class="v">利斯特维扬卡（Листвянка） → 大戈洛（Большое Голоустное）</div></div>
+    <div class="row"><div class="k">途经</div><div class="v">大科特村、斯克佩瑞尔悬崖、鬼桥</div></div>
+    <div class="row"><div class="k">距离</div><div class="v"><strong>45.8 公里</strong>（GPS 实测，1064 个轨迹点）<br>路书与实际行走约 50 公里</div></div>
+    <div class="row"><div class="k">天数</div><div class="v">3 天重装（也可轻装）</div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker">地形</div>
+  <h2>路面与落差</h2>
+  <div class="dl">
+    <div class="row"><div class="k">路面</div><div class="v">土路、碎石路、岩岸、森林小径、崖壁栈道</div></div>
+    <div class="row"><div class="k">落差</div><div class="v">第一天初始段爬升下降较大，其余平缓<br>第二天仅斯克佩瑞尔悬崖段有爬升<br>第三天全程较为平均</div></div>
+    <div class="row"><div class="k">爬升</div><div class="v"><strong>约 2,432 米</strong></div></div>
+    <div class="row"><div class="k">最高点</div><div class="v"><strong>约 869 米</strong>（湖面 456 米）</div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker">注意</div>
+  <h2>危险路段</h2>
+  <p class="tip" style="margin-top:16px">斯克佩瑞尔悬崖横切段、鬼桥栈道</p>
+  <p class="tip" style="margin-top:8px"><strong>恐高者慎入</strong></p>
+  <div class="dl" style="margin-top:26px">
+    <div class="row"><div class="k">路标</div><div class="v">国家公园内成熟路线，路标清晰</div></div>
+    <div class="row"><div class="k">动物</div><div class="v">日常不遇大型野生动物，公园内有熊活动</div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker">补给</div>
+  <h2>水与食物</h2>
+  <div class="dl">
+    <div class="row"><div class="k">餐食</div><div class="v">自己准备。行前方案给伊尔库茨克采购清单与建议</div></div>
+    <div class="row"><div class="k">气罐</div><div class="v">伊尔库茨克当地买，不可上飞机</div></div>
+    <div class="row"><div class="k">补给点</div><div class="v">沿途仅大科特村有有限补给</div></div>
+    <div class="row"><div class="k">用水</div><div class="v">营地可烧热水，生活用水取贝加尔湖水</div></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker">通信</div>
+  <h2>信号与联络</h2>
+  <p class="big" style="margin-top:20px">绝大部分<br>无信号</p>
+  <p class="tip">仅个别点位有信号<br>无信号段建议自备卫星通讯设备</p>
+  <p class="tip" style="margin-top:14px">出发前把行程告知家人</p>
+</section>
+
+<section class="slide cover">
+  <div class="kicker">More</div>
+  <h2 style="font-size:clamp(19px,5.6vw,27px)">完整路线详解<br>与实测轨迹</h2>
+  <div class="hr"></div>
+  <p class="sub">逐段地形说明、营地位置、GPX 轨迹下载</p>
+  <a class="cta" href="/route.html">完整路线详情 →</a>
+  <a class="backlink" href="/track.html">GPX 实测轨迹下载</a>
+</section>
+</div>
+<div id="hint">左右滑动翻页</div>
+<div id="ctl">
+  <button id="btnPrev" disabled>←</button>
+  <span id="num">1 / 7</span>
+  <button id="btnNext">→</button>
+</div>
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var total=slides.length, idx=0;
+  var bar=document.getElementById('bar'), num=document.getElementById('num');
+  var prev=document.getElementById('btnPrev'), next=document.getElementById('btnNext');
+  var hint=document.getElementById('hint');
+  var ticks=document.getElementById('ticks');
+  for(var i=0;i<total;i++) ticks.appendChild(document.createElement('i'));
+  function render(i){
+    idx=Math.max(0,Math.min(total-1,i));
+    slides.forEach(function(s,k){ s.classList.toggle('on',k===idx); });
+    if(slides[idx]) slides[idx].scrollTop=0;
+    bar.style.width=((idx+1)/total*100)+'%';
+    num.textContent=(idx+1)+' / '+total;
+    prev.disabled=(idx===0); next.disabled=(idx===total-1);
+    if(idx===0) hint.classList.add('show'); else hint.classList.remove('show');
+  }
+  next.onclick=function(){render(idx+1)};
+  prev.onclick=function(){render(idx-1)};
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();render(idx+1)}
+    if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();render(idx-1)}
+  });
+  var sx=0,sy=0,deck=document.getElementById('deck');
+  deck.addEventListener('touchstart',function(e){
+    sx=e.touches[0].clientX; sy=e.touches[0].clientY; hint.classList.remove('show');
+  },{passive:true});
+  deck.addEventListener('touchend',function(e){
+    var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>46 && Math.abs(dx)>Math.abs(dy)){ dx<0?render(idx+1):render(idx-1); }
+  },{passive:true});
+  render(0);
+})();
+</script>
+</body>
+</html>
