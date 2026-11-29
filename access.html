@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#f4f4f1">
-<title>抵达与交通：贝加尔湖50径 · 八屏 · 怪咖叔</title>
+<title>抵达与交通：贝加尔湖50径 · · 怪咖叔</title>
 <meta name="description" content="贝加尔湖50径怎么去怎么回：北京直飞伊尔库茨克、公交 526 路到利斯特维扬卡、区间船到大科特、徒步三天、大戈洛长途汽车 123 公里返回。含航班表与三个最容易踩的坑。">
 <meta name="keywords" content="贝加尔湖50径交通,北京飞伊尔库茨克,公交526路,区间船,大戈洛长途汽车,机票航班表">
 <meta name="author" content="怪咖叔">
 <link rel="canonical" href="https://baikal50.cn/access.html">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="抵达与交通：贝加尔湖50径 · 八屏 · 怪咖叔">
+<meta property="og:title" content="抵达与交通：贝加尔湖50径 · · 怪咖叔">
 <meta property="og:description" content="贝加尔湖50径怎么去怎么回：北京直飞伊尔库茨克、公交 526 路到利斯特维扬卡、区间船到大科特、徒步三天、大戈洛长途汽车 123 公里返回。含航班表与三个最容易踩的坑。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://baikal50.cn/access.html">
@@ -118,6 +118,31 @@ tr:last-child td{border-bottom:0}
 @media (min-width:620px){
   .items,.dl,table,.tip{max-width:440px}
 }
+
+    /* ===== 封面 ===== */
+    .cover{background:var(--paper);padding:0;justify-content:flex-end}
+    .cover .cv{position:absolute;inset:0;padding:0 8vw;
+        display:flex;flex-direction:column;justify-content:space-between;
+        padding-top:calc(9vh);padding-bottom:calc(12vh + var(--safe-b))}
+    .cover .cv-top{display:flex;justify-content:space-between;align-items:baseline}
+    .cover .cv-no{font-family:var(--serif);font-size:clamp(46px,14vw,86px);
+        font-weight:600;line-height:.85;letter-spacing:-2px;color:var(--line)}
+    .cover .cv-tag{font-size:9.5px;letter-spacing:4px;color:var(--ink-3);
+        text-transform:uppercase;text-align:right;line-height:1.9}
+    .cover .cv-body{}
+    .cover .cv-kicker{font-size:10px;letter-spacing:4px;color:var(--ink-3);
+        margin-bottom:20px;text-transform:uppercase}
+    .cover h1{font-family:var(--serif);font-size:clamp(34px,11vw,58px);
+        font-weight:600;letter-spacing:1px;line-height:1.24;text-align:left;
+        margin:0 0 26px}
+    .cover .cv-rule{width:64px;height:2px;background:var(--ink);margin-bottom:22px}
+    .cover .cv-sub{font-size:clamp(12.5px,3.5vw,15px);color:var(--ink-2);
+        letter-spacing:.4px;line-height:2;text-align:left;max-width:88%}
+    .cover .cv-sub b{font-weight:600;color:var(--ink)}
+    .cover .cv-foot{display:flex;justify-content:space-between;align-items:flex-end;
+        border-top:1px solid var(--line);padding-top:16px}
+    .cover .cv-foot span{font-size:10.5px;letter-spacing:1.5px;color:var(--ink-3)}
+    .cover .cv-arrow{font-size:15px;color:var(--ink);letter-spacing:0}
 </style>
 </head>
 <body>
@@ -125,10 +150,22 @@ tr:last-child td{border-bottom:0}
 <div id="bar"></div>
 <div id="deck">
 <section class="slide cover on">
-  <div class="kicker">Getting there</div>
-  <h1>抵达与交通</h1>
-  <div class="hr"></div>
-  <p class="sub">五段路<br>从北京走完再回到伊尔库茨克</p>
+  <div class="cv">
+    <div class="cv-top">
+      <div class="cv-no">03</div>
+      <div class="cv-tag">Getting there<br>Beijing → Irkutsk</div>
+    </div>
+    <div class="cv-body">
+      <div class="cv-kicker">抵达与交通</div>
+      <h1>五段路<br>怎么进怎么出</h1>
+      <div class="cv-rule"></div>
+      <p class="cv-sub">从北京出发，走完再回到伊尔库茨克<br><b>直飞 · 公交 · 区间船 · 徒步 · 长途汽车</b></p>
+    </div>
+    <div class="cv-foot">
+      <span>含国内飞伊尔库茨克航班表</span>
+      <span class="cv-arrow">→</span>
+    </div>
+  </div>
 </section>
 
 <section class="slide">
