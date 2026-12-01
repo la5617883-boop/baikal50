@@ -10,7 +10,7 @@
     <meta property="og:image:alt" content="北京往返伊尔库茨克 · 航班">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://baikal50.cn/flights-ikt-hd.jpg">
-<meta name="description" content="国内直飞伊尔库茨克（IKT）航线一览：北京首都、北京大兴、哈尔滨、上海浦东、广州白云、三亚凤凰。航司含国航、S7 西伯利亚航空、伊尔航空、俄罗斯航空，2026—2027 冬春航季，班期以航司实际执行为准。">
+<meta name="description" content="国内直飞伊尔库茨克（IKT）航班表：北京首都、北京大兴、哈尔滨、上海浦东、广州白云、三亚凤凰六地，含国航、S7 西伯利亚航空、伊尔航空、俄罗斯航空的航班号、班期、机型、飞行时长与经济舱价格区间，以及各航线的年度变化情况。2026—2027 冬春航季。">
 <link rel="canonical" href="https://baikal50.cn/flights-ikt.html">
 <link rel="stylesheet" href="/ambience.css">
 <style>
@@ -50,7 +50,57 @@ footer a{color:var(--ink-2);text-decoration:none}
   .page{padding:0 14px 44px}
   .figure{padding:6px}
 }
-</style>
+
+        /* 航班表格 */
+        .flight-table { margin: 28px 0 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        .flight-table table {
+            width: 100%; border-collapse: collapse; font-size: 13.5px;
+            background: #fbfbf9; border: 1px solid #dcded9;
+        }
+        .flight-table caption {
+            caption-side: top; text-align: left; font-size: 12px; color: #767c78;
+            letter-spacing: 1px; padding-bottom: 10px;
+        }
+        .flight-table th {
+            background: #f4f4f1; text-align: left; font-weight: 600; font-size: 12px;
+            color: #3d4441; letter-spacing: .5px; padding: 11px 12px;
+            border-bottom: 1px solid #dcded9; white-space: nowrap;
+        }
+        .flight-table td {
+            padding: 12px; border-bottom: 1px solid #eceee9;
+            vertical-align: top; color: #0c100f;
+        }
+        .flight-table tr:last-child td { border-bottom: none; }
+        .flight-table .ap { font-size: 11px; color: #767c78; letter-spacing: 1px; }
+        .flight-table td:nth-child(7) { white-space: nowrap; font-variant-numeric: tabular-nums; }
+        /* 手机端：表格变卡片 */
+        @media (max-width: 700px) {
+            .flight-table { overflow-x: visible; }
+            .flight-table table { border: none; background: transparent; font-size: 13px; }
+            .flight-table caption { padding-bottom: 12px; }
+            .flight-table thead { display: none; }
+            .flight-table tbody, .flight-table tr, .flight-table td { display: block; width: 100%; }
+            .flight-table tr {
+                background: #fbfbf9; border: 1px solid #dcded9;
+                border-radius: 3px; margin-bottom: 12px; padding: 4px 0;
+            }
+            .flight-table tr:last-child { margin-bottom: 0; }
+            .flight-table td {
+                display: flex; justify-content: space-between; align-items: flex-start;
+                gap: 12px; padding: 8px 14px; border-bottom: 1px solid #eceee9;
+            }
+            .flight-table td:last-child { border-bottom: none; }
+            .flight-table td::before {
+                content: attr(data-label);
+                flex: 0 0 76px; font-size: 11px; color: #767c78;
+                letter-spacing: .5px; padding-top: 2px;
+            }
+            .flight-table td:nth-child(1) { padding-top: 12px; }
+            .flight-table td:nth-child(1)::before { padding-top: 4px; }
+            .flight-table td:nth-child(1) strong { font-size: 15px; }
+            .flight-table td:nth-child(7) { font-variant-numeric: tabular-nums; font-weight: 600; }
+        }
+    </style>
 </head>
 <body>
 <div class="page">
@@ -61,25 +111,118 @@ footer a{color:var(--ink-2);text-decoration:none}
 
     <main>
         <h1>国内飞伊尔库茨克航班表
-            <span class="sub">2026—2027 冬春航季 · 数据截至 2026—10—27 · 班期以航司实际执行为准</span>
+            <span class="sub">2026—2027 冬春航季 · 班期数据截至 2026—10—27 · 价格区间按 2026 年实际成交整理 · 均以航司与平台实时信息为准</span>
         </h1>
 
-        <figure class="figure">
-            <a href="/flights-ikt-hd.jpg" target="_blank" rel="noopener" title="点击查看大图">
-                <picture>
-                    <source srcset="/flights-ikt-hd.webp" type="image/webp">
-                    <img src="/flights-ikt-hd.jpg" width="3120" height="2560"
-                         alt="国内直飞伊尔库茨克（IKT）航线一览：北京首都、北京大兴、哈尔滨、上海浦东、广州白云、三亚凤凰六个城市，国航、S7 西伯利亚航空、伊尔航空、俄罗斯航空四家航司的班期与机型，2026—2027 冬春航季。">
-                </picture>
-            </a>
-        </figure>
-        <p class="cap">点击图片可查看大图 · 班期以航司实际执行为准</p>
+        <div class="flight-table">
+            <table>
+                <caption>国内直飞伊尔库茨克（IKT）· 2026—2027 冬春航季</caption>
+                <thead>
+                    <tr>
+                        <th>始发城市</th>
+                        <th>航司</th>
+                        <th>航班号</th>
+                        <th>班期</th>
+                        <th>机型</th>
+                        <th>飞行时长</th>
+                        <th>单程经济舱参考</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="始发城市"><strong>北京首都</strong><br><span class="ap">PEK</span></td>
+                        <td data-label="航司">国航</td>
+                        <td data-label="航班号">CA869 / CA870</td>
+                        <td data-label="班期">每日 1 班</td>
+                        <td data-label="机型">波音 737</td>
+                        <td data-label="飞行时长">约 3 小时</td>
+                        <td data-label="单程经济舱">¥1,800–3,500</td>
+                    </tr>
+                    <tr>
+                        <td data-label="始发城市"><strong>北京首都</strong><br><span class="ap">PEK</span></td>
+                        <td data-label="航司">S7 西伯利亚航空</td>
+                        <td data-label="航班号">—</td>
+                        <td data-label="班期">每周四、六</td>
+                        <td data-label="机型">波音 737-800</td>
+                        <td data-label="飞行时长">约 3 小时</td>
+                        <td data-label="单程经济舱">¥1,500–3,000</td>
+                    </tr>
+                    <tr>
+                        <td data-label="始发城市"><strong>北京大兴</strong><br><span class="ap">PKX</span></td>
+                        <td data-label="航司">S7 西伯利亚航空</td>
+                        <td data-label="航班号">S76314 等</td>
+                        <td data-label="班期">每周数班</td>
+                        <td data-label="机型">空客 A320</td>
+                        <td data-label="飞行时长">约 3 小时 10 分</td>
+                        <td data-label="单程经济舱">¥1,400–2,900</td>
+                    </tr>
+                    <tr>
+                        <td data-label="始发城市"><strong>哈尔滨</strong><br><span class="ap">HRB</span></td>
+                        <td data-label="航司">伊尔航空</td>
+                        <td data-label="航班号">IO2892</td>
+                        <td data-label="班期">每周 1 班（季节性）</td>
+                        <td data-label="机型">—</td>
+                        <td data-label="飞行时长">约 2 小时 40 分</td>
+                        <td data-label="单程经济舱">¥1,200–2,500</td>
+                    </tr>
+                    <tr>
+                        <td data-label="始发城市"><strong>上海浦东</strong><br><span class="ap">PVG</span></td>
+                        <td data-label="航司">S7 西伯利亚航空</td>
+                        <td data-label="航班号">S76326</td>
+                        <td data-label="班期">每周二、四</td>
+                        <td data-label="机型">波音 737-800</td>
+                        <td data-label="飞行时长">约 4 小时 45 分</td>
+                        <td data-label="单程经济舱">¥2,200–4,200</td>
+                    </tr>
+                    <tr>
+                        <td data-label="始发城市"><strong>广州白云</strong><br><span class="ap">CAN</span></td>
+                        <td data-label="航司">S7 西伯利亚航空</td>
+                        <td data-label="航班号">S76320</td>
+                        <td data-label="班期">每周 2 班</td>
+                        <td data-label="机型">空客 A320</td>
+                        <td data-label="飞行时长">约 5 小时 15 分</td>
+                        <td data-label="单程经济舱">¥2,500–4,500</td>
+                    </tr>
+                    <tr>
+                        <td data-label="始发城市"><strong>三亚凤凰</strong><br><span class="ap">SYX</span></td>
+                        <td data-label="航司">俄罗斯航空</td>
+                        <td data-label="航班号">SU867 / SU866</td>
+                        <td data-label="班期">每周二、五、日</td>
+                        <td data-label="机型">空客 A320</td>
+                        <td data-label="飞行时长">约 6 小时</td>
+                        <td data-label="单程经济舱">¥2,800–5,000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="note">
+            <strong>关于价格</strong>
+            <ul>
+                <li>上表价格是经济舱单程的<strong>大致区间</strong>，按 2026 年实际成交价整理，<strong>不是实时报价</strong>。</li>
+                <li><strong>旺季明显高于区间上限</strong>：6–9 月徒步季、春节、国庆前后，北京直飞常见 ¥3,500–5,500，提前 1–2 个月订能压到区间内。</li>
+                <li><strong>淡季低于区间下限</strong>：11 月至次年 3 月（除春节），北京直飞常见 ¥1,300–2,000。</li>
+                <li>票价随舱位、提前期、退改条件波动很大，<strong>订票前请以购票平台实时报价为准</strong>。</li>
+            </ul>
+        </div>
+
+        <div class="note">
+            <strong>航班年度变化</strong>
+            <ul>
+                <li><strong>北京首都—伊尔库茨克</strong>：国航 CA869/870 是长期稳定航线，全年每日 1 班，是进出这条线最可靠的一条。S7 于 2026 年 10 月恢复该航线，每周四、六两班，给自己多一个选择。</li>
+                <li><strong>北京大兴—伊尔库茨克</strong>：S7 在大兴的班期近年有增有减，冬春航季通常每周数班，夏季可能加密。</li>
+                <li><strong>哈尔滨—伊尔库茨克</strong>：季节性航线，只在特定时段执飞，冬季与夏季的安排不一样，每年都要重新确认。</li>
+                <li><strong>上海、广州</strong>：S7 的长航线，班期不多（每周 2 班左右），但价格常年坚挺，且中转衔接不如北京方便。</li>
+                <li><strong>三亚—伊尔库茨克</strong>：2026 年 3 月才开航的新航线，主要服务俄罗斯赴海南避寒客流，返程票在俄方一侧更好买。</li>
+                <li><strong>整体趋势</strong>：中俄互免签证后，2026 年直飞班次比 2025 年增加，但仍集中在首都机场；二线城市航线以季节性、包机为主，稳定性差。<strong>订票时请直接搜索目的地 IKT，不要只按航班号查</strong>——哈尔滨等季节性航线尤其容易查不到。</li>
+            </ul>
+        </div>
 
         <div class="note">
             <strong>说明</strong>
             <ul>
-                <li><strong>票价不在本页列出</strong>——机票价格随舱位与时间波动，写死的数字很快过期，请以购票平台实时报价为准。机票由你自己订，我们可以在行前方案里给建议航班与到达时间。</li>
-                <li>上图航线与班期按航司公开时刻整理（数据截至 2026—10—27）。<strong>冬春航季中途调整频繁</strong>，出行前请再向航司确认。</li>
+                <li>机票由你自己订，我们可以在行前方案里给建议航班与到达时间。</li>
+                <li>上表航线与班期按航司公开时刻整理（数据截至 2026—10—27）。<strong>冬春航季中途调整频繁</strong>，出行前请再向航司确认。</li>
                 <li>订票时请直接搜索目的地 <strong>IKT</strong>，不要只按航班号查；哈尔滨等季节性航线尤其容易查不到。</li>
             </ul>
         </div>
