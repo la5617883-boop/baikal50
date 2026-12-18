@@ -151,6 +151,36 @@ Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /track-summary.json
+Disallow: /track-*.json
+Disallow: /_internal/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /track-summary.json
+Disallow: /track-*.json
+Disallow: /_internal/
+
+User-agent: Google-Agent
+Allow: /
+Disallow: /track-summary.json
+Disallow: /track-*.json
+Disallow: /_internal/
+
+User-agent: Google-GeminiNotebook
+Allow: /
+Disallow: /track-summary.json
+Disallow: /track-*.json
+Disallow: /_internal/
+
+User-agent: Meta-WebIndexer
+Allow: /
+Disallow: /track-summary.json
+Disallow: /track-*.json
+Disallow: /_internal/
+
 # 上述未显式列出的 AI 爬虫（含未来的新爬虫）走此默认组，行为一致
 User-agent: CCBot
 Allow: /
@@ -167,3 +197,8 @@ Disallow: /_internal/
 
 # ── 站点地图 ───────────────────────────────────────────────────
 Sitemap: https://baikal50.cn/sitemap.xml
+
+# ── Agent 发现层 ────────────────────────────────────────────────
+# 机器入口清单（ARD）：https://baikal50.cn/.well-known/ard.json
+# MCP：https://ai.baikal50.cn/mcp ｜ 全站入口：https://baikal50.cn/api/gateway
+Agentmap: https://baikal50.cn/.well-known/ard.json
