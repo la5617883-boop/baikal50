@@ -20,40 +20,48 @@
 # 个人下载 GPX 用于自己徒步导航始终免费 —— robots.txt 只约束爬虫，
 # 不影响真人访问。许可范围详见 license.html。
 #
+# Content Speech/Usage 信号（Cloudflare Content Signals Policy，与上面「全开放」一致）：
+#   每个 User-agent 组内一行 Content-Signal: ai-train=yes, search=yes, ai-input=yes
 # ══════════════════════════════════════════════════════════════════
 
 # ── 搜索引擎 ───────────────────────────────────────────────────
 User-agent: Googlebot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Bingbot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Baiduspider
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: YandexBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: DuckDuckBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Applebot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
@@ -62,120 +70,140 @@ Disallow: /_internal/
 # ── AI 助手与检索 ──────────────────────────────────────────────
 # 欢迎抓页面与 GPX（GPX 内含版权署名元数据）
 User-agent: GPTBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: OAI-SearchBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: ChatGPT-User
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: ClaudeBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Claude-Web
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: anthropic-ai
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: PerplexityBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Perplexity-User
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Google-Extended
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Applebot-Extended
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: meta-externalagent
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: cohere-ai
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Amazonbot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: YouBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Bytespider
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Claude-SearchBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Claude-User
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Google-Agent
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Google-GeminiNotebook
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
 Disallow: /_internal/
 
 User-agent: Meta-WebIndexer
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
@@ -183,6 +211,7 @@ Disallow: /_internal/
 
 # 上述未显式列出的 AI 爬虫（含未来的新爬虫）走此默认组，行为一致
 User-agent: CCBot
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
@@ -190,6 +219,7 @@ Disallow: /_internal/
 
 # ── 默认：其他所有爬虫 ─────────────────────────────────────────
 User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 Allow: /
 Disallow: /track-summary.json
 Disallow: /track-*.json
