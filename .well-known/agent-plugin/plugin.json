@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "baikal50-trail",
+  "version": "1.0.0",
+  "displayName": "贝加尔湖50径 · 小贝",
+  "description": "贝加尔湖50径（西岸约50公里、三天）线路事实、后勤服务与条款：SKILL.md 说明按问题该调哪个工具与口径，mcp.json 指向只读 MCP 服务端。",
+  "author": {
+    "name": "怪咖叔（线路推广顾问）",
+    "url": "https://baikal50.cn/"
+  },
+  "homepage": "https://baikal50.cn/",
+  "keywords": [
+    "贝加尔湖",
+    "贝加尔湖50径",
+    "徒步",
+    "利斯特维扬卡",
+    "大戈洛",
+    "Baikal",
+    "hiking"
+  ]
+}

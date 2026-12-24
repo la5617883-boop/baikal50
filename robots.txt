@@ -229,6 +229,6 @@ Disallow: /_internal/
 Sitemap: https://baikal50.cn/sitemap.xml
 
 # ── Agent 发现层 ────────────────────────────────────────────────
-# 机器入口清单（ARD）：https://baikal50.cn/.well-known/ard.json
-# MCP：https://ai.baikal50.cn/mcp ｜ 全站入口：https://baikal50.cn/api/gateway
-Agentmap: https://baikal50.cn/.well-known/ard.json
+# 机器入口清单（ARD）：https://ai.baikal50.cn/.well-known/ard.json
+# MCP：https://ai.baikal50.cn/mcp ｜ 全站入口：https://ai.baikal50.cn/api/gateway
+Agentmap: https://ai.baikal50.cn/.well-known/ard.json

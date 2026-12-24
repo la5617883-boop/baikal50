@@ -1,5 +1,5 @@
 > 本文件是 https://baikal50.cn/best-route.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
-> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
+> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://ai.baikal50.cn/.well-known/api-catalog
 
 # 贝加尔湖徒步，走哪条线 大径 45.8 公里 · 三天 / 单日线 17.79 公里 · 一天
 

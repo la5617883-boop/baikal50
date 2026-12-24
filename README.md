@@ -6,12 +6,12 @@
 
 - 站点：https://baikal50.cn/
 - 运营方：贝加尔湖50径 · 线路推广顾问 怪咖叔（https://baikal50.cn/about.html）
-- 全站入口（端点清单、字段说明、关键事实与边界）：https://baikal50.cn/api/gateway
-- AI 发现说明：https://baikal50.cn/llms.txt
+- 全站入口（端点清单、字段说明、关键事实与边界）：https://ai.baikal50.cn/api/gateway
+- AI 发现说明：https://ai.baikal50.cn/llms.txt
 - MCP（只读，streamable HTTP）：https://ai.baikal50.cn/mcp
-- A2A 智能体名片：https://baikal50.cn/.well-known/agent-card.json
-- API 目录（RFC 9727）：https://baikal50.cn/.well-known/api-catalog ｜ OpenAPI：https://baikal50.cn/.well-known/openapi.json
-- 智能体发现清单（ARD）：https://baikal50.cn/.well-known/ard.json
+- A2A 智能体名片：https://ai.baikal50.cn/.well-known/agent-card.json
+- API 目录（RFC 9727）：https://ai.baikal50.cn/.well-known/api-catalog ｜ OpenAPI：https://ai.baikal50.cn/.well-known/openapi.json
+- 智能体发现清单（ARD）：https://ai.baikal50.cn/.well-known/ard.json
 - 问答全集（73 问）：https://baikal50.cn/ask.html ｜ 纯文字版：https://baikal50.cn/ask.md
 
 ## 事实源文件（与站点同一份）

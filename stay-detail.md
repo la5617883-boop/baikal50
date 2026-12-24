@@ -1,5 +1,5 @@
 > 本文件是 https://baikal50.cn/stay-detail.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
-> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
+> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://ai.baikal50.cn/.well-known/api-catalog
 
 # 贝加尔湖徒步，晚上睡哪 17 处官方营地 · 119 个帐篷位 · 一处客房门 · 2026 收费
 

@@ -1,0 +1,311 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "贝加尔湖50径 · 只读信息接口",
+  "version": "1.1.1",
+  "summary": "贝加尔湖西岸 利斯特维扬卡 → 大戈洛 重装徒步的路线事实、后勤服务价格与条款、官方问答检索。",
+  "description": "全部接口只读、无鉴权、无账号、无支付入口。价格是报价（按团计价），不是成交价。对话式调用见 MCP：https://ai.baikal50.cn/mcp（类型 application/mcp-server-card+json 的名片：https://ai.baikal50.cn/mcp/server-card）。",
+  "contact": {
+   "name": "怪咖叔（线路推广顾问）",
+   "url": "https://baikal50.cn/",
+   "email": "chq324@126.com"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://ai.baikal50.cn"
+  }
+ ],
+ "externalDocs": {
+  "description": "入口总览：端点清单、关键事实与边界",
+  "url": "https://ai.baikal50.cn/api/gateway"
+ },
+ "paths": {
+  "/api/gateway": {
+   "get": {
+    "operationId": "getGateway",
+    "summary": "入口总览：全站端点清单、字段说明、关键事实与边界",
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "端点清单与关键事实"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/trail": {
+   "get": {
+    "operationId": "getTrail",
+    "summary": "线路总览与供给：起终点、里程、爬升、季节、服务包档位与转述规范（for_travel_agent）",
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "线路总览与供给"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/route-params": {
+   "get": {
+    "operationId": "getRouteParams",
+    "summary": "按天数取分段里程、累计爬升、难度、途经点",
+    "parameters": [
+     {
+      "name": "days",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "3",
+        "4"
+       ]
+      },
+      "description": "只支持 3 天与 4 天两种走法；缺参数返回 400 + example"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "每日分段与爬升"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/quote": {
+   "get": {
+    "operationId": "getQuote",
+    "summary": "按人数取全程后勤服务包报价（按团计价）",
+    "parameters": [
+     {
+      "name": "persons",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string"
+      },
+      "description": "人数，1–12"
+     },
+     {
+      "name": "tier",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "default": "guide_only"
+      },
+      "description": "缺省 guide_only；旧档位已下架"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "报价、包含项、不含项、单项自选价目"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/gear": {
+   "get": {
+    "operationId": "getGear",
+    "summary": "装备与证件清单",
+    "parameters": [
+     {
+      "name": "plan",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "heavy",
+        "light"
+       ],
+       "default": "heavy"
+      },
+      "description": "重装或轻装"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "装备清单、证件要求、许可说明、保险提示"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/qa": {
+   "get": {
+    "operationId": "searchQa",
+    "summary": "站内问答检索（最多 8 条）；不带 q 返回问题目录",
+    "parameters": [
+     {
+      "name": "q",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string"
+      },
+      "description": "关键词，如 许可 / 船 / 装备"
+     },
+     {
+      "name": "full",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "enum": [
+        "1"
+       ]
+      },
+      "description": "带 q 时省略；目录模式下 full=1 连答案一起返回"
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "匹配的既有问答条目"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/.well-known/search": {
+   "get": {
+    "operationId": "searchSite",
+    "summary": "全站内容检索，返回 Markdown 原文片段",
+    "parameters": [
+     {
+      "name": "q",
+      "in": "query",
+      "required": true,
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "成功",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "description": "Markdown 片段"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/chat": {
+   "post": {
+    "operationId": "askXiaobei",
+    "summary": "对话接口（AI 替身小贝，限流 20 次/分钟/IP，日配额见 /api/gateway limits）",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "properties": {
+         "messages": {
+          "type": "array",
+          "items": {
+           "type": "object",
+           "properties": {
+            "role": {
+             "type": "string"
+            },
+            "content": {
+             "type": "string"
+            }
+           },
+           "required": [
+            "role",
+            "content"
+           ]
+          }
+         }
+        },
+        "required": [
+         "messages"
+        ]
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "回答",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "answer": {
+           "type": "string"
+          },
+          "model": {
+           "type": "string"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "问题太长、为空或 JSON 非法"
+     },
+     "429": {
+      "description": "触发限流或配额"
+     },
+     "503": {
+      "description": "对话接口暂停使用"
+     }
+    }
+   }
+  }
+ }
+}

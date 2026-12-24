@@ -1,5 +1,5 @@
 > 本文件是 https://baikal50.cn/cost-detail.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
-> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
+> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://ai.baikal50.cn/.well-known/api-catalog
 
 # 贝加尔湖徒步，一趟要花多少钱 逐项清单 · 2026 价目 · 按人算
 

@@ -1,0 +1,60 @@
+{
+ "specVersion": "0.91",
+ "entries": [
+  {
+   "identifier": "urn:air:baikal50.cn:mcp:xiaobei",
+   "displayName": "小贝 · 贝加尔湖50径 MCP 服务端",
+   "type": "application/mcp-server-card+json",
+   "url": "https://ai.baikal50.cn/mcp/server-card",
+   "description": "贝加尔湖西岸利斯特维扬卡—大戈洛约 50 公里重装徒步的路线事实、后勤服务包价格与条款、官方问答检索。只读工具，无鉴权。",
+   "capabilities": [
+    "get_trail_facts",
+    "get_offer",
+    "search_qa",
+    "ask_xiaobei",
+    "get_route_params",
+    "get_gear_list"
+   ],
+   "representativeQueries": [
+    "贝加尔湖西岸徒步要几天，多少公里",
+    "贝加尔湖徒步许可多少钱，怎么办理",
+    "从利斯特维扬卡徒步到大戈洛，沿途在哪过夜",
+    "贝加尔湖徒步后勤服务包括什么，多少钱",
+    "贝加尔湖50径三天怎么分配里程"
+   ]
+  },
+  {
+   "identifier": "urn:air:baikal50.cn:agent:xiaobei",
+   "displayName": "小贝 · 贝加尔湖50径 AI 替身（A2A）",
+   "type": "application/a2a-agent-card+json",
+   "url": "https://ai.baikal50.cn/.well-known/agent-card.json",
+   "description": "A2A 智能体名片。只回答贝加尔湖50径的线路信息与档期，不代办预订、不产生报价。",
+   "capabilities": [
+    "query-schedule",
+    "get-route-params",
+    "start-pre-trip-consult"
+   ],
+   "representativeQueries": [
+    "贝加尔湖50径几月可以走",
+    "这条线多长，累计爬升多少",
+    "贝加尔湖徒步需要办什么许可"
+   ]
+  },
+  {
+   "identifier": "urn:air:baikal50.cn:plugin:baikal50-trail",
+   "displayName": "贝加尔湖50径 · Agent Plugin（技能 + MCP 打包）",
+   "type": "application/agent-plugins+zip",
+   "url": "https://ai.baikal50.cn/.well-known/agent-plugin/baikal50-trail-plugin.zip",
+   "description": "Agent Plugins 1.1 包：skills/baikal50-trail/SKILL.md（按问题选工具 + 口径 + 边界）与 mcp.json（指向只读 MCP 服务端 https://ai.baikal50.cn/mcp）。目录形式见 https://ai.baikal50.cn/.well-known/agent-plugin/plugin.json。",
+   "capabilities": [
+    "skill:baikal50-trail",
+    "mcp:https://ai.baikal50.cn/mcp"
+   ],
+   "representativeQueries": [
+    "贝加尔湖西岸徒步的路线事实和装备清单",
+    "贝加尔湖徒步后勤服务包括什么",
+    "去贝加尔湖徒步需要办什么许可，多少钱"
+   ]
+  }
+ ]
+}

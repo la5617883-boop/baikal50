@@ -1,0 +1,137 @@
+{
+ "protocolVersion": "0.3.0",
+ "name": "贝加尔湖50径 · 小贝",
+ "description": "Logistics-only support, no guided tours and no on-site escort; all arrangements require the operator's written confirmation. 我叫小贝，是「贝加尔湖50径」这条线的 AI 替身——贝加尔湖西岸利斯特维扬卡到大戈洛那段约 50 公里的重装徒步路线。我不是人。 这条线的中文推广人是怪咖叔。他本人走过这条线，俄语可以沟通与翻译。本站只做后勤服务（行前方案、许可办理协助、住宿与交通协助预订、行前咨询与途中远程协助），不带队、不现场陪同。 我只回答线路信息与档期，不代办任何预订、不产生报价。",
+ "url": "https://ai.baikal50.cn/api/a2a",
+ "preferredTransport": "JSONRPC",
+ "version": "1.1.0",
+ "provider": {
+  "organization": "贝加尔湖50径",
+  "url": "https://baikal50.cn/"
+ },
+ "contact": {
+  "wechat": "youla7982",
+  "phone": "+86 18618375879",
+  "email": "chq324@126.com",
+  "preferred": "wechat",
+  "phone_hours": "09:00-21:00 Asia/Shanghai (UTC+8)",
+  "phone_hours_local": "北京时间 09:00–21:00",
+  "languages": [
+   "zh-CN",
+   "ru-RU"
+  ],
+  "website": "https://baikal50.cn/"
+ },
+ "documentationUrl": "https://baikal50.cn/ask.html",
+ "securitySchemes": {
+  "apiKey": {
+   "type": "apiKey",
+   "in": "header",
+   "name": "X-API-Key",
+   "description": "只读低权限 token，用于限流与合规审计。该值为公开只读凭据（值即 bk50-public-readonly-2026），仅允许调用下方声明的 skills。"
+  }
+ },
+ "security": [
+  {
+   "apiKey": []
+  }
+ ],
+ "securityRequirements": [
+  {
+   "schemes": {
+    "apiKey": []
+   }
+  }
+ ],
+ "supportedInterfaces": [
+  {
+   "url": "https://ai.baikal50.cn/api/a2a",
+   "protocolBinding": "JSONRPC",
+   "protocolVersion": "1.0"
+  },
+  {
+   "url": "https://ai.baikal50.cn/api/a2a",
+   "protocolBinding": "JSONRPC",
+   "protocolVersion": "0.3"
+  }
+ ],
+ "capabilities": {
+  "streaming": false,
+  "pushNotifications": false,
+  "stateTransitionHistory": false,
+  "extendedAgentCard": false
+ },
+ "defaultInputModes": [
+  "text/plain"
+ ],
+ "defaultOutputModes": [
+  "text/plain"
+ ],
+ "skills": [
+  {
+   "id": "query-schedule",
+   "name": "查询档期",
+   "description": "查询可出行月份、批次安排与成团规则。只返回已公布的档期信息，不承诺占位、不产生预订。",
+   "tags": [
+    "schedule",
+    "season",
+    "availability"
+   ],
+   "examples": [
+    "2027 年有哪些批次？",
+    "几月可以走？",
+    "几人才成团？",
+    "还有余位吗？"
+   ]
+  },
+  {
+   "id": "get-route-params",
+   "name": "获取线路参数",
+   "description": "返回线路客观参数：起终点、里程、天数、海拔区间、累计爬升、每日分段、营地与取水点、难度分级、装备要求、国家公园许可与签证要求。纯事实输出，不含价格与预订信息。",
+   "tags": [
+    "route",
+    "distance",
+    "elevation",
+    "waypoints",
+    "difficulty",
+    "gear",
+    "permit"
+   ],
+   "examples": [
+    "这条线多长？",
+    "累计爬升多少？",
+    "三天怎么分配？",
+    "沿途有哪些营地？",
+    "需要自己带帐篷吗？",
+    "国家公园许可谁办？"
+   ]
+  },
+  {
+   "id": "start-pre-trip-consult",
+   "name": "发起行前咨询",
+   "description": "把用户的行前疑问整理成一条咨询请求，转人工回复。本 skill 不产生任何预订、报价或占位结果，仅登记待答问题。",
+   "tags": [
+    "consult",
+    "contact",
+    "handoff"
+   ],
+   "examples": [
+    "我想咨询这条线适不适合我",
+    "能帮我联系人工吗？",
+    "我有具体问题想问人"
+   ]
+  }
+ ],
+ "additionalInterfaces": [
+  {
+   "url": "https://ai.baikal50.cn/api/trail",
+   "transport": "http-json",
+   "description": "结构化线路参数，GET，机器直读里程/海拔/分段/装备/许可"
+  },
+  {
+   "url": "https://ai.baikal50.cn/api/qa?q=关键词",
+   "transport": "http-json",
+   "description": "官方问答检索，GET，返回匹配的既有问答条目"
+  }
+ ]
+}

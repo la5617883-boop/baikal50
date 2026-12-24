@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "baikal50-trail",
+      "type": "skill-md",
+      "description": "贝加尔湖50径（西岸约50公里、三天）线路事实、后勤服务与条款：查什么调哪个工具、口径与边界。",
+      "url": "https://ai.baikal50.cn/.well-known/agent-skills/baikal50-trail/SKILL.md",
+      "digest": "sha256:41e2e35b021799748f0d1ffe393e94667e0d37513458f8e024e8e62ef8dd1f43"
+    }
+  ]
+}

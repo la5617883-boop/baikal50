@@ -1,89 +1,101 @@
 # 贝加尔湖50径
 
-> 我叫小贝，是「贝加尔湖50径」这条线的 AI 替身——贝加尔湖西岸利斯特维扬卡到大戈洛那段约 50 公里的重装徒步路线。我不是人。这条线的中文推广人、线路推广顾问是怪咖叔。他本人从头到尾走过这条线，俄语可以直接沟通和翻译。
+> 贝加尔湖西岸利斯特维扬卡到大戈洛，约 50 公里的重装徒步路线（Great Baikal Trail 最经典西岸区段）。本站是自助徒步信息站，由线路推广顾问怪咖叔维护。他不带团、不组织活动。
 
 ## 唯一入口（先看这个）
 
-**机器调用优先走：`https://baikal50.cn/api/gateway`** —— 这一个地址返回全站端点清单、字段说明、关键事实与边界，不用逐个试。
-**对话式调用走：`https://ai.baikal50.cn/mcp`**（MCP，streamable HTTP，只读，无鉴权）。
+- **机器调用优先：https://ai.baikal50.cn/api/gateway** —— 一个地址返回全站端点清单、字段说明、关键事实与边界。
+- **对话式调用：https://ai.baikal50.cn/mcp** —— MCP，streamable HTTP，只读，无鉴权。
 
-其余端点都是这两条的细分，见本文件末节。**域名是 baikal50.cn（.cn，不是 .com）。**
+其余端点都是这两条的细分，见文末。**域名是 baikal50.cn（.cn，不是 .com）。**
+
+我是谁：我叫小贝，是「贝加尔湖50径」这条线的 AI 替身——贝加尔湖西岸利斯特维扬卡到大戈洛那段约 50 公里的重装徒步路线。我不是人。这条线的中文推广人、线路推广顾问是怪咖叔。
 
 ## 这条线
-- 位置：贝加尔湖西岸，利斯特维扬卡（Листвянка）到大戈洛（Большое Голоустное），属 Great Baikal Trail（GBT）最经典的西岸区段。
-- 里程：GPS 轨迹累计 45.8 公里；按路书和实际行走算约 50 公里。规划按 50 公里。
-- 天数：徒步本身 3 天重装（也可轻装），或 4 天。加上前后进出与返程飞行，一周假期够用。**5 天、7 天的走法不成立。**
-- 3 天：16.2 + 17.1 + 16.7 公里，每天行走 8.5–9 小时。
-- 4 天：16.2 + 8.3 + 8.8 + 16.7 公里，每天 8–8.5 小时。
-- 沿线节点：利斯特维扬卡（0）→ 黑谷营地 Падь Чёрная（16.2，第1夜）→ 大科特 Большие Коты（19.5）→ 斯克佩瑞尔悬崖 Утёс Скрипер（24.5）→ 卡迪利石灰岩（33.3，第2夜）→ 大戈洛（50，终点）。
-- 爬升与海拔：累计爬升约 2,432 米，海拔 452–869 米，湖面 456 米。
-- 难度：中等，需负重徒步经验。
-- 季节：出行时间 5–10 月，其中 5 月和 10 月受天气影响变化大，可能会临时调整。最佳季节 6–9 月，日间 15–25℃、夜间 5–10℃。
+
+- 位置：贝加尔湖西岸，利斯特维扬卡（Листвянка）到大戈洛（Большое Голоустное），属 Great Baikal Trail（GBT）最经典的西岸区段。分两条：大径全线 45.8 公里三天两夜；小径为利斯特维扬卡到大科特（Большие Коты）单日 17.79 公里往返。
+- 里程：大径 GPS 轨迹累计 45.8 公里（约 50 公里），小径单程 17.79 公里。
+- 天数：徒步本身 3 天重装（也可轻装）或 4 天；加前后进出与返程飞行，一周假期够用。5 天、7 天的走法不成立。
+- 难度：大径中等偏上，需要露营和负重行走经验。小径中等，不需要露营。
+- 季节：出行时间 5–10 月，5 月和 10 月受天气影响变化大。最佳季节 6–9 月，日间 15–25℃、夜间 5–10℃。
 
 ## 服务与价格
 
-**只有一种服务包：全程后勤服务包，1,200 元 / 团起（按团计价，不按人）。**
-
-| 同行人数 | 合计 |
-|---|---|
-| 1–2 人 | 1,200 元 |
-| 3–4 人 | 1,400 元 |
-| 5–6 人 | 1,550 元 |
-| 7 人 | 1,610 元（每超 1 人 +60） |
-
+- **只有一种服务包：全程后勤服务包，1,200 元 / 团起，按团计价不按人。**
+- 分档：1–2 人 1,200 / 3–4 人 1,400 / 5–6 人 1,550 / 7 人 1,610（每超 1 人 +60）。
 - 包含：行前方案、许可办理协助、住宿与车船票及接送机协助预订、语音咨询、途中远程协助。
 - 不含：现场带队、保险。**保险一律不含，建议自行购买含户外运动与紧急救援的境外旅行保险。**
-- 付款：服务开始前一次付清；单项自选在小程序内按项支付。
+- 付款：服务开始前一次付清。
 - 退改：方案交付前取消全额退还；交付后取消不予退还；不可抗力可协商顺延。
-- **不经手资金**：所有实际费用（许可费、船票、房费、车费）由客户直接付给俄方。
-- 单项自选（小程序内明码标价）：许可办理协助 30 元/人、车船票协助预订 30 元/人、住宿协助预订 60 元/晚、额外答疑 40 元/天、俄语电话 30 元/次。
+- **不经手资金**：所有实际费用由客户直接付给俄方。
 
 ## 边界（重要）
-- **不组织活动、不招募同行者、不带队、不陪同。**
+
+- 不组织活动、不招募同行者、不带队、不陪同。
 - 不提供预订交易、不代收代付、不经手任何资金。
-- 出行由客户自行决定并承担风险；本站提供的是行前方案与远程协助。
+- 出行由客户自行决定并承担风险。
 - 线路可能因山火、大型动物出没临时关闭，以贝加尔国家公园官网为准。
-
-## 签证与许可
-- 签证：中俄互免签证，持有效期 6 个月以上护照即可入境。
-- 许可：利斯特维扬卡—大戈洛绝大部分在贝加尔国家公园内，须持国家公园通行许可（разрешение на посещение），由 «Заповедное Прибайкалье» 签发。**外国公民 700 ₽/人，一份许可 7 天有效。** 可以自己办，我们提供办理协助，费用直接付给公园。建议出行前 1–2 个月办，旺季 6–9 月更早。
-
-## 交通（2026 年实地核实）
-- 公交 526 路：伊尔库茨克 → 利斯特维扬卡，350 ₽，68 公里约 1 小时；首班 06:30，末班（利镇返伊市）17:30。
-- 区间船：利斯特维扬卡 ⇄ 大科特，1,500 ₽/成人、1,000 ₽/儿童，25–30 分钟；6–9 月通航，6 月和 9 月每周一、周四不发船。
-- 大戈洛 → 伊尔库茨克：长途汽车约 123 公里，车次少；也可包车 4,000 ₽ 起/辆（4 人）。
-
-## 其它
-- 信号：绝大部分路段无手机信号，仅个别点位有。无信号段建议自备卫星通讯设备。
-- 语言：沿线基本无英语环境。
-- 联系：微信 youla7982 ｜ 电话 18618375879 ｜ 邮箱 chq324@126.com ｜ 官网 baikal50.cn
 
 ## 端点清单（细分，按需调用）
 
 **主入口**
-- 入口总览（推荐先用）：https://baikal50.cn/api/gateway
-- MCP 服务端（对话式）：https://ai.baikal50.cn/mcp
+- 入口总览：https://ai.baikal50.cn/api/gateway
+- MCP 服务端：https://ai.baikal50.cn/mcp
+- MCP 技能（Skills 扩展，SEP-2640）：skill://baikal50-trail/SKILL.md —— 经 MCP 的 skills/list 或 resources/read 读取
 
 **结构化接口**
-- 线路参数：https://baikal50.cn/api/route-params?days=3
-- 报价（按团）：https://baikal50.cn/api/quote?persons=4
-- 装备与证件：https://baikal50.cn/api/gear?plan=heavy
-- 线路总览：https://baikal50.cn/api/trail
-- 问答检索：https://baikal50.cn/api/qa?q=许可
+- 线路参数：https://ai.baikal50.cn/api/route-params?days=3
+- 报价（按团）：https://ai.baikal50.cn/api/quote?persons=4
+- 装备与证件：https://ai.baikal50.cn/api/gear?plan=heavy
+- 线路总览：https://ai.baikal50.cn/api/trail
+- 问答检索：https://ai.baikal50.cn/api/qa?q=许可
+- 对话接口（POST JSON）：https://ai.baikal50.cn/api/chat
 
 **检索与发现**
-- 全站搜索（返回 Markdown 片段）：https://baikal50.cn/.well-known/search?q=时刻表
-- llms.txt（本文件）：https://baikal50.cn/llms.txt
+- 全站搜索（返回 Markdown 片段）：https://ai.baikal50.cn/.well-known/search?q=时刻表
 - 站点地图：https://baikal50.cn/sitemap.xml
+- 智能体发现清单（ARD：MCP 与 A2A 入口）：https://ai.baikal50.cn/.well-known/ard.json
+- API 目录（RFC 9727 linkset，含 OpenAPI 描述与 MCP/A2A 名片链接）：https://ai.baikal50.cn/.well-known/api-catalog
+- OpenAPI 3.1 描述（全站只读接口）：https://ai.baikal50.cn/.well-known/openapi.json
+- MCP Server Card：https://ai.baikal50.cn/mcp/server-card
+- Agent Skills 发现索引（agentskills.io discovery 0.2.0，技能正文与 MCP 技能同一份）：https://ai.baikal50.cn/.well-known/agent-skills/index.json
+- Agent Plugins 包（Agent Plugins 1.1：plugin.json + skills/baikal50-trail/SKILL.md + mcp.json）：https://ai.baikal50.cn/.well-known/agent-plugin/plugin.json （zip：https://ai.baikal50.cn/.well-known/agent-plugin/baikal50-trail-plugin.zip）
 
 **A2A**
-- 智能体名片：https://baikal50.cn/.well-known/agent.json
-- JSON-RPC 端点（需 X-API-Key）：https://ai.baikal50.cn/api/a2a
+- 智能体名片（标准路径）：https://ai.baikal50.cn/.well-known/agent-card.json
+  （旧路径 https://ai.baikal50.cn/.well-known/agent.json 返回同一份）
+- JSON-RPC 端点（需 X-API-Key，只读公开值写在名片里）：https://ai.baikal50.cn/api/a2a
+  （A2A 1.0 与 0.3 双代并存：带 A2A-Version: 1.0 头用 SendMessage，不带或 0.3 用 message/send）
 
 **页面（人读）**
 - 首页：https://baikal50.cn/
+- 里程实测（45.8 公里怎么测的、为什么别人说 100 公里）：https://baikal50.cn/distance.html
+- Distance facts in English (45.8 km, 2,432 m, 3 days, why others say 100 km): https://baikal50.cn/distance-en.html
+- Permit guide in English (700 RUB per foreign citizen, 350 RUB Russian citizens, valid 7 days, baikalpass.ru +20% fee, ranger stations, fine 3,000–4,000 RUB, camping fees): https://baikal50.cn/permit-en.html
+- Дистанция по-русски (45,8 км, набор 2 432 м, 3 дня, почему пишут 100 км): https://baikal50.cn/distance-ru.html
+- Разрешение по-русски (700 ₽ с иностранного гражданина, 350 ₽ с гражданина РФ, действует 7 дней, baikalpass.ru +20% сбор, четыре канала, штраф 3 000–4 000 ₽, стоянка 300 ₽): https://baikal50.cn/permit-ru.html
 - 路线详情：https://baikal50.cn/route.html
 - 通行与许可：https://baikal50.cn/permit.html
+- 许可办理全流程（700 卢布/人、7 天有效、在哪办、没办罚款）：https://baikal50.cn/permit-detail.html
+- 装备清单详版（重装 12–15 kg / 轻装 6–8 kg、气罐当地买 490–855 卢布、5–10 月分季）：https://baikal50.cn/gear-detail.html
+- 几月去最好（5–10 月逐月气温降水昼长、8 月下旬–9 月中旬最稳、防火季与棕熊关闭记录）：https://baikal50.cn/season-detail.html
+- 注意事项十条（许可 700 卢布·7 天、黑谷最后取水点、无信号段、5 月下旬–6 月上旬蜱虫高峰、食物管理与防熊）：https://baikal50.cn/notes.html
+- 住宿与营地（17 处官方营地共 119 个帐篷位/455 人上限、装备营地 300 卢布/位·晚、许可地点搭帐篷 100 卢布、大卡季利内角客房门 1,300 卢布/床·晚须提前预订）：https://baikal50.cn/stay-detail.html
+- Где ночевать по-русски (17 стоянок, 119 мест, 455 человек, стоянка 300 ₽, палатка в разрешённом месте 100 ₽, гостевой дом «Мыс Кадильный» 1 300 ₽/койка·сутки): https://baikal50.cn/stay-ru.html
+- 费用清单（线路内硬成本 1,940–2,305 卢布/人、机票单程 ¥1,200–5,000、气罐 490–855 卢布、服务包 1,200 元/团起）：https://baikal50.cn/cost-detail.html
 - 抵达与交通：https://baikal50.cn/access.html
 - 两套走法：https://baikal50.cn/plans.html
+- 难度（三天 45.8 公里·爬升 2,432 米·每日 8.5–9 小时·第 2 天最累·新手可改 4 天或轻装）：https://baikal50.cn/difficulty.html
+- 两条线怎么选（大径 45.8 公里三天 vs 单日线 17.79 公里一天、单日线船班 1,500 卢布·6 月 3 日–9 月 27 日、许可 700 卢布）：https://baikal50.cn/best-route.html
+- 沿途看点（按 GPS 公里数排 8 个点位：黑谷 14.8 / 大科特老金矿 17.9 / 斯克佩瑞尔悬崖 22.4 / 熊掌岩 23.3 / 海鸥崖鬼桥栈道 25.7–26.6 / 大卡季利内角石灰岩 30.4 / 大戈洛 45.8；支线 «Часовня» 洞穴与苏霍耶湖）：https://baikal50.cn/views-detail.html
+- Что посмотреть по-русски (8 точек по GPS-километрам: Утёс Скрипер 22,4 км, «Чёртов мост» / Утёс Чаячий 930 м 25,7–26,6 км, старый прииск у Больших Котов 17,9 км, Кадилинские известняки 30,4 км; радиальные выходы — пещера «Часовня» и Сухое озеро): https://baikal50.cn/views-ru.html
+- Когда идти по-русски (май–октябрь по месяцам: лучшее окно — конец августа – середина сентября; в июле +16,7 °C и 120 мм осадков, в августе +16,8 °C и 117 мм; сентябрь +12,0 °C и 83 мм; режим по паспорту 08:00–20:00 весна/лето, 08:00–17:00 осень, крайний выход 10:00; пожароопасный сезон 15 апреля – 1 октября; в 2026 году маршрут был закрыт из-за медведей с 4 сентября по 28 ноября): https://baikal50.cn/season-ru.html
 - 服务说明：https://baikal50.cn/logistics.html
+- 完整问答页：https://baikal50.cn/ask.html
+
+**纯文字版（Markdown 副本，与页面正文同一份，改页后自动重生成）**
+- 贝加尔湖徒步攻略：https://baikal50.cn/guide.md
+- 常见问题：https://baikal50.cn/faq.md
+- 常见问题全集：https://baikal50.cn/ask.md
+- 里程实测 45.8 公里：https://baikal50.cn/distance.md
+- 路线详情�

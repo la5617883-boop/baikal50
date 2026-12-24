@@ -1,5 +1,5 @@
 > 本文件是 https://baikal50.cn/permit.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
-> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
+> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://ai.baikal50.cn/.well-known/api-catalog
 
 # 贝加尔湖50径 · 通行与许可须知 进入国家公园，为什么要办手续、怎么办 · 怪咖叔
 

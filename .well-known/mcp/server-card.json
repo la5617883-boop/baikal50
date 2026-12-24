@@ -1,0 +1,18 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+ "name": "cn.baikal50/xiaobei",
+ "version": "1.0.0",
+ "description": "贝加尔湖50径（西岸约50公里徒步）路线事实、后勤服务与条款；只读，无鉴权。",
+ "title": "小贝 · 贝加尔湖50径",
+ "websiteUrl": "https://baikal50.cn/",
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://ai.baikal50.cn/mcp",
+   "supportedProtocolVersions": [
+    "2025-06-18",
+    "2026-07-28"
+   ]
+  }
+ ]
+}
