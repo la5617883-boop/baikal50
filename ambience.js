@@ -10,7 +10,7 @@
 (function () {
   'use strict';
 
-  var SOURCES = ['/audio/ambience-loop.m4a', '/audio/ambience-loop.mp3'];
+  var SOURCES = ['/audio/ambience-loop-v2.m4a', '/audio/ambience-loop-v2.mp3'];
 
   function build() {
     var btn = document.createElement('button');

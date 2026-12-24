@@ -51,6 +51,7 @@
     #credit a { color:inherit; }
     #legend { position:fixed; right:22px; top:60px; font-size:11px; color:#6b7480; line-height:2; text-align:right; pointer-events:none; z-index:10; }
     #legend i { display:inline-block; width:16px; height:2px; margin-left:8px; vertical-align:middle; }
+    #loading { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; color:#8a94a0; font-size:13px; letter-spacing:.5px; z-index:5; pointer-events:none; text-align:center; padding:0 24px; }
     #backlinks { position:fixed; left:0; right:0; bottom:0; display:none; }
     @media (max-width: 640px) {
       #hud { left:16px; top:56px; }
@@ -180,6 +181,8 @@ var _hmt = _hmt || [];
   <div id="km">0.0 / 45.8 km</div>
 </div>
 <div id="hint">单指拖动旋转 · 双指缩放</div>
+<div id="loading">正在加载地形数据（约 400 KB）…</div>
+<script>window.addEventListener('error',function(e){var l=document.getElementById('loading');if(l&&!document.querySelector('canvas'))l.textContent='地形加载失败：'+(e.message||'网络太慢')+'，请刷新重试';});</script>
 <div id="credit">地形：AWS Terrain Tiles (Mapzen terrarium)｜轨迹：baikal50.cn 实测　<a href="/license.html">使用条款</a></div>
 
 <script type="importmap">
@@ -207,7 +210,7 @@ async function gray(url) {
   const ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0);
   return ctx.getImageData(0, 0, img.width, img.height).data;
 }
-const hdata = await gray('terrain-height.png');
+const hdata = await gray('terrain-height-v2.webp');
 const ldata = await gray('terrain-lake.png');
 const [EMIN, EMAX] = data.elevMap;
 
@@ -234,6 +237,7 @@ const renderer = new THREE.WebGLRenderer({ antialias:true });
 renderer.setSize(innerWidth, innerHeight);
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 document.body.appendChild(renderer.domElement);
+{ const _lo = document.getElementById('loading'); if (_lo) _lo.remove(); }
 
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true; controls.dampingFactor = 0.07;
