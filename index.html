@@ -34,6 +34,12 @@
     <link rel="describedby" href="https://ai.baikal50.cn/llms.txt">
     <link rel="api-catalog" href="https://ai.baikal50.cn/.well-known/api-catalog">
     <link rel="service-desc" href="https://ai.baikal50.cn/.well-known/openapi.json">
+    <!-- Agent 端点声明（Search for agents 约定）：全站搜索返回 Markdown。
+         2026-12-23 曾回退（CF 边缘会自动注入同一组）；2026-12-24 主域改灰云后注入消失 → 手动补回，指向 ai 子域 -->
+    <meta name="agent:endpoint" content="https://ai.baikal50.cn/.well-known/search?q={query}">
+    <meta name="agent:method" content="GET">
+    <meta name="agent:instructions" content="Search public pages of baikal50.cn by keyword. Each result is a Markdown extract with a link to its source page.">
+    <meta name="agent:documentation" content="https://ai.baikal50.cn/llms.txt">
     <style>
     :root {
         --ink: #0c100f;          /* 主文字：近黑 */
