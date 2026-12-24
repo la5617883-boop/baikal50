@@ -74,12 +74,14 @@
       audio.setAttribute('webkit-playsinline', '');
 
       audio.addEventListener('playing', function () {
+        btn.classList.remove('is-loading');
         btn.classList.add('is-playing');
         btn.setAttribute('aria-pressed', 'true');
         btn.title = '暂停　贝加尔湖西岸环境音';
         fadeIn(audio);
       });
       audio.addEventListener('pause', function () {
+        btn.classList.remove('is-loading');
         btn.classList.remove('is-playing');
         btn.setAttribute('aria-pressed', 'false');
         btn.title = '播放　贝加尔湖西岸环境音';
@@ -107,6 +109,7 @@
 
     btn.addEventListener('click', function () {
       var a = ensureAudio();
+      btn.classList.add('is-loading');
       if (!a.paused) { fadeOut(a); return; }
 
       var marked = false;
