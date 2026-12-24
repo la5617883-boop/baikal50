@@ -1,0 +1,63 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://ai.baikal50.cn/api/gateway",
+   "service-desc": [
+    {
+     "href": "https://ai.baikal50.cn/.well-known/openapi.json",
+     "type": "application/openapi+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://ai.baikal50.cn/llms.txt",
+     "type": "text/plain"
+    }
+   ],
+   "service-meta": [
+    {
+     "href": "https://ai.baikal50.cn/api/gateway",
+     "type": "application/json"
+    }
+   ]
+  },
+  {
+   "anchor": "https://ai.baikal50.cn/mcp",
+   "service-desc": [
+    {
+     "href": "https://ai.baikal50.cn/mcp/server-card",
+     "type": "application/mcp-server-card+json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://ai.baikal50.cn/llms.txt",
+     "type": "text/plain"
+    }
+   ]
+  },
+  {
+   "anchor": "https://ai.baikal50.cn/.well-known/agent-card.json",
+   "service-desc": [
+    {
+     "href": "https://ai.baikal50.cn/.well-known/agent-card.json",
+     "type": "application/a2a-agent-card+json"
+    }
+   ]
+  },
+  {
+   "anchor": "https://ai.baikal50.cn/.well-known/api-catalog",
+   "item": [
+    {
+     "href": "https://ai.baikal50.cn/api/gateway"
+    },
+    {
+     "href": "https://ai.baikal50.cn/mcp"
+    },
+    {
+     "href": "https://ai.baikal50.cn/.well-known/agent-card.json"
+    }
+   ]
+  }
+ ]
+}
