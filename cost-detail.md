@@ -1,5 +1,5 @@
 > 本文件是 https://baikal50.cn/cost-detail.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
-> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://ai.baikal50.cn/.well-known/api-catalog
+> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
 
 # 贝加尔湖徒步，一趟要花多少钱 逐项清单 · 2026 价目 · 按人算
 
@@ -144,6 +144,7 @@ S7 与俄航多数票价档只含手提 10kg，重装背包需另购托运；含
 - 看**带什么**：[装备清单详版](/gear-detail.html)
 - 看**什么时候去**：[逐月气温与开放情况](/season-detail.html)
 - 看**多少公里**：[45.8 公里 GPS 实测](/distance.html)
+- 看**俄文版费用页**：[Сколько стоит Байкальская тропа](/cost-ru.html)
 
 > 费用的特点很明确：线路本身不贵，最大的变量是机票和你想怎么睡。先把这四项硬成本记住，剩下的按自己的情况加。
 
