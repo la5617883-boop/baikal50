@@ -1,5 +1,5 @@
 > 本文件是 https://baikal50.cn/difficulty.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
-> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://ai.baikal50.cn/.well-known/api-catalog
+> 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
 
 # 贝加尔湖徒步，到底难不难 45.8 公里 · 三天 · 爬升 2,432 米
 
@@ -120,6 +120,7 @@
 - 看**带什么**：[装备清单详版](/gear-detail.html)
 - 看**什么时候去**：[逐月气温与开放情况](/season-detail.html)
 - 看**出发前注意事项**：[取水、信号、熊与蜱虫](/notes.html)
+- 看**事故点、危险路段、求救与医疗**：[安全详版](/safety-detail.html)
 - 看**整趟多少钱**：[逐项费用清单](/cost-detail.html)
 - 下载**GPX 轨迹**：[轨迹下载](/track.html)
 
