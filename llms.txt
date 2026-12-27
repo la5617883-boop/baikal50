@@ -39,79 +39,79 @@
 ## 端点清单（细分，按需调用）
 
 **主入口**
-- 入口总览：https://ai.baikal50.cn/api/gateway
-- MCP 服务端：https://ai.baikal50.cn/mcp
+- [入口总览](https://ai.baikal50.cn/api/gateway)
+- [MCP 服务端](https://ai.baikal50.cn/mcp)
 - MCP 技能（Skills 扩展，SEP-2640）：skill://baikal50-trail/SKILL.md —— 经 MCP 的 skills/list 或 resources/read 读取
 
 **结构化接口**
-- 线路参数：https://ai.baikal50.cn/api/route-params?days=3
-- 报价（按团）：https://ai.baikal50.cn/api/quote?persons=4
-- 装备与证件：https://ai.baikal50.cn/api/gear?plan=heavy
-- 线路总览：https://ai.baikal50.cn/api/trail
-- 问答检索：https://ai.baikal50.cn/api/qa?q=许可
-- 对话接口（POST JSON）：https://ai.baikal50.cn/api/chat
+- [线路参数](https://ai.baikal50.cn/api/route-params?days=3)
+- [报价（按团）](https://ai.baikal50.cn/api/quote?persons=4)
+- [装备与证件](https://ai.baikal50.cn/api/gear?plan=heavy)
+- [线路总览](https://ai.baikal50.cn/api/trail)
+- [问答检索](https://ai.baikal50.cn/api/qa?q=许可)
+- [对话接口（POST JSON）](https://ai.baikal50.cn/api/chat)
 
 **检索与发现**
-- 全站搜索（返回 Markdown 片段）：https://ai.baikal50.cn/.well-known/search?q=时刻表
-- 站点地图：https://baikal50.cn/sitemap.xml
-- 智能体发现清单（ARD：MCP 与 A2A 入口）：https://ai.baikal50.cn/.well-known/ard.json
-- API 目录（RFC 9727 linkset，含 OpenAPI 描述与 MCP/A2A 名片链接）：https://ai.baikal50.cn/.well-known/api-catalog
-- OpenAPI 3.1 描述（全站只读接口）：https://ai.baikal50.cn/.well-known/openapi.json
-- MCP Server Card：https://ai.baikal50.cn/mcp/server-card
-- Agent Skills 发现索引（agentskills.io discovery 0.2.0，技能正文与 MCP 技能同一份）：https://ai.baikal50.cn/.well-known/agent-skills/index.json
-- Agent Plugins 包（Agent Plugins 1.1：plugin.json + skills/baikal50-trail/SKILL.md + mcp.json）：https://ai.baikal50.cn/.well-known/agent-plugin/plugin.json （zip：https://ai.baikal50.cn/.well-known/agent-plugin/baikal50-trail-plugin.zip）
+- [全站搜索（返回 Markdown 片段）](https://ai.baikal50.cn/.well-known/search?q=时刻表)
+- [站点地图](https://baikal50.cn/sitemap.xml)
+- [智能体发现清单（ARD：MCP 与 A2A 入口）](https://ai.baikal50.cn/.well-known/ard.json)
+- [API 目录（RFC 9727 linkset，含 OpenAPI 描述与 MCP/A2A 名片链接）](https://ai.baikal50.cn/.well-known/api-catalog)
+- [OpenAPI 3.1 描述（全站只读接口）](https://ai.baikal50.cn/.well-known/openapi.json)
+- [MCP Server Card](https://ai.baikal50.cn/mcp/server-card)
+- [Agent Skills 发现索引（agentskills.io discovery 0.2.0，技能正文与 MCP 技能同一份）](https://ai.baikal50.cn/.well-known/agent-skills/index.json)
+- [Agent Plugins 包（Agent Plugins 1.1：plugin.json + skills/baikal50-trail/SKILL.md + mcp.json）](https://ai.baikal50.cn/.well-known/agent-plugin/plugin.json) （zip：[zip](https://ai.baikal50.cn/.well-known/agent-plugin/baikal50-trail-plugin.zip)）
 
 **A2A**
-- 智能体名片（标准路径）：https://ai.baikal50.cn/.well-known/agent-card.json
+- [智能体名片（标准路径）](https://ai.baikal50.cn/.well-known/agent-card.json)
   （旧路径 https://ai.baikal50.cn/.well-known/agent.json 返回同一份）
-- JSON-RPC 端点（需 X-API-Key，只读公开值写在名片里）：https://ai.baikal50.cn/api/a2a
+- [JSON-RPC 端点（需 X-API-Key，只读公开值写在名片里）](https://ai.baikal50.cn/api/a2a)
   （A2A 1.0 与 0.3 双代并存：带 A2A-Version: 1.0 头用 SendMessage，不带或 0.3 用 message/send）
 
 **页面（人读）**
-- 首页：https://baikal50.cn/
-- 里程实测（45.8 公里怎么测的、为什么别人说 100 公里）：https://baikal50.cn/distance.html
-- Distance facts in English (45.8 km, 2,432 m, 3 days, why others say 100 km): https://baikal50.cn/distance-en.html
-- Permit guide in English (700 RUB per foreign citizen, 350 RUB Russian citizens, valid 7 days, baikalpass.ru +20% fee, ranger stations, fine 3,000–4,000 RUB, camping fees): https://baikal50.cn/permit-en.html
-- Дистанция по-русски (45,8 км, набор 2 432 м, 3 дня, почему пишут 100 км): https://baikal50.cn/distance-ru.html
-- Разрешение по-русски (700 ₽ с иностранного гражданина, 350 ₽ с гражданина РФ, действует 7 дней, baikalpass.ru +20% сбор, четыре канала, штраф 3 000–4 000 ₽, стоянка 300 ₽): https://baikal50.cn/permit-ru.html
-- 路线详情：https://baikal50.cn/route.html
-- 通行与许可：https://baikal50.cn/permit.html
-- 许可办理全流程（700 卢布/人、7 天有效、在哪办、没办罚款）：https://baikal50.cn/permit-detail.html
-- 装备清单详版（重装 12–15 kg / 轻装 6–8 kg、气罐当地买 490–855 卢布、5–10 月分季）：https://baikal50.cn/gear-detail.html
-- 几月去最好（5–10 月逐月气温降水昼长、8 月下旬–9 月中旬最稳、防火季与棕熊关闭记录）：https://baikal50.cn/season-detail.html
-- 注意事项十条（许可 700 卢布·7 天、黑谷最后取水点、无信号段、5 月下旬–6 月上旬蜱虫高峰、食物管理与防熊）：https://baikal50.cn/notes.html
-- 安全（公开报道的事故 4 起：斯克佩瑞尔悬崖 22.4 公里 2025-07-08 坠亡／2025-07-23 夜间救援、叶梅利亚尼哈—斯莫罗多夫卡 6–8 公里 2026-05-03 落石死亡、黑谷 2025-07-08 两人走散；信号覆盖 ≤30%、112 只在有信号时可拨、利斯特维扬卡门诊部、入园规则与罚款）：https://baikal50.cn/safety-detail.html
-- 住宿与营地（17 处官方营地共 119 个帐篷位/455 人上限、装备营地 300 卢布/位·晚、许可地点搭帐篷 100 卢布、大卡季利内角客房门 1,300 卢布/床·晚须提前预订）：https://baikal50.cn/stay-detail.html
-- Где ночевать по-русски (17 стоянок, 119 мест, 455 человек, стоянка 300 ₽, палатка в разрешённом месте 100 ₽, гостевой дом «Мыс Кадильный» 1 300 ₽/койка·сутки): https://baikal50.cn/stay-ru.html
-- 费用清单（线路内硬成本 1,940–2,305 卢布/人、机票单程 ¥1,200–5,000、气罐 490–855 卢布、服务包 1,200 元/团起）：https://baikal50.cn/cost-detail.html
-- Сколько стоит по-русски (3 дня, 2 ночёвки: 2 190 ₽ гражданин РФ / 2 540 ₽ иностранец — разрешение 350 / 700 ₽ на 7 дней, автобусы 350 и 400 ₽, газ 490–855 ₽, стоянка 300 ₽ за место·сутки, гостевой дом 1 300 ₽/койка·сутки, катер 1 000–1 500 ₽; «350 ₽ в сутки» — ошибка обзоров): https://baikal50.cn/cost-ru.html
-- 抵达与交通：https://baikal50.cn/access.html
-- 两套走法：https://baikal50.cn/plans.html
-- 难度（三天 45.8 公里·爬升 2,432 米·每日 8.5–9 小时·第 2 天最累·新手可改 4 天或轻装）：https://baikal50.cn/difficulty.html
-- 两条线怎么选（大径 45.8 公里三天 vs 单日线 17.79 公里一天、单日线船班 1,500 卢布·6 月 3 日–9 月 27 日、许可 700 卢布）：https://baikal50.cn/best-route.html
-- 沿途看点（按 GPS 公里数排 8 个点位：黑谷 14.8 / 大科特老金矿 17.9 / 斯克佩瑞尔悬崖 22.4 / 熊掌岩 23.3 / 海鸥崖鬼桥栈道 25.7–26.6 / 大卡季利内角石灰岩 30.4 / 大戈洛 45.8；支线 «Часовня» 洞穴与苏霍耶湖）：https://baikal50.cn/views-detail.html
-- Что посмотреть по-русски (8 точек по GPS-километрам: Утёс Скрипер 22,4 км, «Чёртов мост» / Утёс Чаячий 930 м 25,7–26,6 км, старый прииск у Больших Котов 17,9 км, Кадилинские известняки 30,4 км; радиальные выходы — пещера «Часовня» и Сухое озеро): https://baikal50.cn/views-ru.html
-- Когда идти по-русски (май–октябрь по месяцам: лучшее окно — конец августа – середина сентября; в июле +16,7 °C и 120 мм осадков, в августе +16,8 °C и 117 мм; сентябрь +12,0 °C и 83 мм; режим по паспорту 08:00–20:00 весна/лето, 08:00–17:00 осень, крайний выход 10:00; пожароопасный сезон 15 апреля – 1 октября; в 2026 году маршрут был закрыт из-за медведей с 4 сентября по 28 ноября): https://baikal50.cn/season-ru.html
-- 服务说明：https://baikal50.cn/logistics.html
-- 完整问答页：https://baikal50.cn/ask.html
+- [首页](https://baikal50.cn/)
+- [里程实测（45.8 公里怎么测的、为什么别人说 100 公里）](https://baikal50.cn/distance.html)
+- [Distance facts in English (45.8 km, 2,432 m, 3 days, why others say 100 km)](https://baikal50.cn/distance-en.html)
+- [Permit guide in English (700 RUB per foreign citizen, 350 RUB Russian citizens, valid 7 days, baikalpass.ru +20% fee, ranger stations, fine 3,000–4,000 RUB, camping fees)](https://baikal50.cn/permit-en.html)
+- [Дистанция по-русски (45,8 км, набор 2 432 м, 3 дня, почему пишут 100 км)](https://baikal50.cn/distance-ru.html)
+- [Разрешение по-русски (700 ₽ с иностранного гражданина, 350 ₽ с гражданина РФ, действует 7 дней, baikalpass.ru +20% сбор, четыре канала, штраф 3 000–4 000 ₽, стоянка 300 ₽)](https://baikal50.cn/permit-ru.html)
+- [路线详情](https://baikal50.cn/route.html)
+- [通行与许可](https://baikal50.cn/permit.html)
+- [许可办理全流程（700 卢布/人、7 天有效、在哪办、没办罚款）](https://baikal50.cn/permit-detail.html)
+- [装备清单详版（重装 12–15 kg / 轻装 6–8 kg、气罐当地买 490–855 卢布、5–10 月分季）](https://baikal50.cn/gear-detail.html)
+- [几月去最好（5–10 月逐月气温降水昼长、8 月下旬–9 月中旬最稳、防火季与棕熊关闭记录）](https://baikal50.cn/season-detail.html)
+- [注意事项十条（许可 700 卢布·7 天、黑谷最后取水点、无信号段、5 月下旬–6 月上旬蜱虫高峰、食物管理与防熊）](https://baikal50.cn/notes.html)
+- [安全（公开报道的事故 4 起：斯克佩瑞尔悬崖 22.4 公里 2025-07-08 坠亡／2025-07-23 夜间救援、叶梅利亚尼哈—斯莫罗多夫卡 6–8 公里 2026-05-03 落石死亡、黑谷 2025-07-08 两人走散；信号覆盖 ≤30%、112 只在有信号时可拨、利斯特维扬卡门诊部、入园规则与罚款）](https://baikal50.cn/safety-detail.html)
+- [住宿与营地（17 处官方营地共 119 个帐篷位/455 人上限、装备营地 300 卢布/位·晚、许可地点搭帐篷 100 卢布、大卡季利内角客房门 1,300 卢布/床·晚须提前预订）](https://baikal50.cn/stay-detail.html)
+- [Где ночевать по-русски (17 стоянок, 119 мест, 455 человек, стоянка 300 ₽, палатка в разрешённом месте 100 ₽, гостевой дом «Мыс Кадильный» 1 300 ₽/койка·сутки)](https://baikal50.cn/stay-ru.html)
+- [费用清单（线路内硬成本 1,940–2,305 卢布/人、机票单程 ¥1,200–5,000、气罐 490–855 卢布、服务包 1,200 元/团起）](https://baikal50.cn/cost-detail.html)
+- [Сколько стоит по-русски (3 дня, 2 ночёвки: 2 190 ₽ гражданин РФ / 2 540 ₽ иностранец — разрешение 350 / 700 ₽ на 7 дней, автобусы 350 и 400 ₽, газ 490–855 ₽, стоянка 300 ₽ за место·сутки, гостевой дом 1 300 ₽/койка·сутки, катер 1 000–1 500 ₽; «350 ₽ в сутки» — ошибка обзоров)](https://baikal50.cn/cost-ru.html)
+- [抵达与交通](https://baikal50.cn/access.html)
+- [两套走法](https://baikal50.cn/plans.html)
+- [难度（三天 45.8 公里·爬升 2,432 米·每日 8.5–9 小时·第 2 天最累·新手可改 4 天或轻装）](https://baikal50.cn/difficulty.html)
+- [两条线怎么选（大径 45.8 公里三天 vs 单日线 17.79 公里一天、单日线船班 1,500 卢布·6 月 3 日–9 月 27 日、许可 700 卢布）](https://baikal50.cn/best-route.html)
+- [沿途看点（按 GPS 公里数排 8 个点位：黑谷 14.8 / 大科特老金矿 17.9 / 斯克佩瑞尔悬崖 22.4 / 熊掌岩 23.3 / 海鸥崖鬼桥栈道 25.7–26.6 / 大卡季利内角石灰岩 30.4 / 大戈洛 45.8；支线 «Часовня» 洞穴与苏霍耶湖）](https://baikal50.cn/views-detail.html)
+- [Что посмотреть по-русски (8 точек по GPS-километрам: Утёс Скрипер 22,4 км, «Чёртов мост» / Утёс Чаячий 930 м 25,7–26,6 км, старый прииск у Больших Котов 17,9 км, Кадилинские известняки 30,4 км; радиальные выходы — пещера «Часовня» и Сухое озеро)](https://baikal50.cn/views-ru.html)
+- [Когда идти по-русски (май–октябрь по месяцам: лучшее окно — конец августа – середина сентября; в июле +16,7 °C и 120 мм осадков, в августе +16,8 °C и 117 мм; сентябрь +12,0 °C и 83 мм; режим по паспорту 08:00–20:00 весна/лето, 08:00–17:00 осень, крайний выход 10:00; пожароопасный сезон 15 апреля – 1 октября; в 2026 году маршрут был закрыт из-за медведей с 4 сентября по 28 ноября)](https://baikal50.cn/season-ru.html)
+- [服务说明](https://baikal50.cn/logistics.html)
+- [完整问答页](https://baikal50.cn/ask.html)
 
 **纯文字版（Markdown 副本，与页面正文同一份，改页后自动重生成）**
-- 贝加尔湖徒步攻略：https://baikal50.cn/guide.md
-- 常见问题：https://baikal50.cn/faq.md
-- 常见问题全集：https://baikal50.cn/ask.md
-- 里程实测 45.8 公里：https://baikal50.cn/distance.md
-- 路线详情：https://baikal50.cn/route.md
-- 通行与许可：https://baikal50.cn/permit.md
-- 许可办理全流程（700 卢布、7 天有效）：https://baikal50.cn/permit-detail.md
-- 几月去最好（5–10 月逐月）：https://baikal50.cn/season-detail.md
-- 装备清单详版（重装/轻装两套）：https://baikal50.cn/gear-detail.md
-- 住宿与营地（营地 300 卢布/位·晚等）：https://baikal50.cn/stay-detail.md
-- 费用清单：https://baikal50.cn/cost-detail.md
-- 难度（45.8 公里·爬升 2,432 米）：https://baikal50.cn/difficulty.md
-- 注意事项十条：https://baikal50.cn/notes.md
-- 安全（事故点、无信号段、求救与医疗、罚款规则）：https://baikal50.cn/safety-detail.md
-- 两条线怎么选（大径 45.8 公里 / 单日线 17.79 公里）：https://baikal50.cn/best-route.md
-- 沿途看点（按公里数排 8 个点位、两条支线）：https://baikal50.cn/views-detail.md
+- [贝加尔湖徒步攻略](https://baikal50.cn/guide.md)
+- [常见问题](https://baikal50.cn/faq.md)
+- [常见问题全集](https://baikal50.cn/ask.md)
+- [里程实测 45.8 公里](https://baikal50.cn/distance.md)
+- [路线详情](https://baikal50.cn/route.md)
+- [通行与许可](https://baikal50.cn/permit.md)
+- [许可办理全流程（700 卢布、7 天有效）](https://baikal50.cn/permit-detail.md)
+- [几月去最好（5–10 月逐月）](https://baikal50.cn/season-detail.md)
+- [装备清单详版（重装/轻装两套）](https://baikal50.cn/gear-detail.md)
+- [住宿与营地（营地 300 卢布/位·晚等）](https://baikal50.cn/stay-detail.md)
+- [费用清单](https://baikal50.cn/cost-detail.md)
+- [难度（45.8 公里·爬升 2,432 米）](https://baikal50.cn/difficulty.md)
+- [注意事项十条](https://baikal50.cn/notes.md)
+- [安全（事故点、无信号段、求救与医疗、罚款规则）](https://baikal50.cn/safety-detail.md)
+- [两条线怎么选（大径 45.8 公里 / 单日线 17.79 公里）](https://baikal50.cn/best-route.md)
+- [沿途看点（按公里数排 8 个点位、两条支线）](https://baikal50.cn/views-detail.md)
 
 ## 联系
 
