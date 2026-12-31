@@ -1,0 +1,33 @@
+/* 全站排版统一（2026-12-30）
+   一、行距与段距收紧（更紧凑）：所有内容页共用，放在页面自带 <style> 之后加载。
+   二、断行修正：号码/时刻不折行（.nb），标点不单独起行（由正文标记配合）。 */
+
+body { line-height: 1.85; }
+
+main { padding-top: 42px; }
+
+body p { margin: 0 0 11px; }
+body h1 { line-height: 1.5; }
+body h2 { margin: 32px 0 10px; padding-bottom: 6px; line-height: 1.5; }
+body h3 { margin: 20px 0 6px; line-height: 1.55; }
+body ul, body ol { margin: 0 0 11px; }
+body li { margin-bottom: 4px; }
+body blockquote { margin: 16px 0; }
+body hr { margin: 26px 0; }
+body table { margin: 14px 0 18px; }
+body td, body th { line-height: 1.65; }
+body .note { margin: 16px 0; padding: 13px 16px; }
+body .note strong { margin-bottom: 4px; }
+
+/* 号码、时刻、价格等不可拆开的小串 */
+.nb, .tel, .nw { white-space: nowrap; }
+
+/* 避免段末孤行与孤字 */
+body p, body li, body h1, body h2, body h3,
+body .note, body td, body th { text-wrap: pretty; }
+
+@media (max-width: 600px) {
+    main { padding-top: 30px; }
+    body h2 { margin-top: 26px; }
+    body h3 { margin-top: 16px; }
+}
