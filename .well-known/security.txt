@@ -1,0 +1,4 @@
+Contact: mailto:chq324@126.com
+Expires: 2027-12-29T00:00:00.000Z
+Preferred-Languages: zh, en, ru
+Canonical: https://baikal50.cn/.well-known/security.txt
