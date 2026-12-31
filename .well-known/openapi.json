@@ -2,7 +2,7 @@
  "openapi": "3.1.0",
  "info": {
   "title": "贝加尔湖50径 · 只读信息接口",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "summary": "贝加尔湖西岸 利斯特维扬卡 → 大戈洛 重装徒步的路线事实、后勤服务价格与条款、官方问答检索。",
   "description": "全部接口只读、无鉴权、无账号、无支付入口。价格是报价（按团计价），不是成交价。对话式调用见 MCP：https://ai.baikal50.cn/mcp（类型 application/mcp-server-card+json 的名片：https://ai.baikal50.cn/mcp/server-card）。",
   "contact": {
@@ -68,6 +68,7 @@
       "name": "days",
       "in": "query",
       "required": true,
+      "example": "3",
       "schema": {
        "type": "string",
        "enum": [
@@ -102,6 +103,7 @@
       "name": "persons",
       "in": "query",
       "required": true,
+      "example": "4",
       "schema": {
        "type": "string"
       },
@@ -111,11 +113,18 @@
       "name": "tier",
       "in": "query",
       "required": false,
+      "example": "dajing",
       "schema": {
        "type": "string",
-       "default": "guide_only"
+       "enum": [
+        "dajing",
+        "pack1",
+        "pack3",
+        "pack2"
+       ],
+       "default": "dajing"
       },
-      "description": "缺省 guide_only；旧档位已下架"
+      "description": "缺省 dajing（大径全程后勤服务包，整团计价）；另有 pack1 小径一日通 / pack3 小径两日通 / pack2 小径安心版"
      }
     ],
     "responses": {
@@ -142,6 +151,7 @@
       "name": "plan",
       "in": "query",
       "required": false,
+      "example": "heavy",
       "schema": {
        "type": "string",
        "enum": [
@@ -177,6 +187,7 @@
       "name": "q",
       "in": "query",
       "required": false,
+      "example": "许可",
       "schema": {
        "type": "string"
       },
@@ -186,6 +197,7 @@
       "name": "full",
       "in": "query",
       "required": false,
+      "example": "1",
       "schema": {
        "type": "string",
        "enum": [
@@ -219,6 +231,7 @@
       "name": "q",
       "in": "query",
       "required": true,
+      "example": "许可",
       "schema": {
        "type": "string"
       }
