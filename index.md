@@ -89,3 +89,9 @@
 
 - [巡线笔记作者·怪咖叔](/about.html)
 - [贝加尔湖史地](/history.html)——十二月党人与伊尔库茨克
+- [距离实测](/distance.html)——45.8 公里
+- [什么时候去](/season-detail.html)——逐月气温、降水与路况
+- [装备清单](/gear-detail.html)——重装 / 轻装两套
+- [住哪：营地、床位与收费](/stay-detail.html)
+- [费用清单](/cost-detail.html)——逐项费用
+- [安全](/safety-detail.html)——信号、动物、撤退路线
