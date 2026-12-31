@@ -1,0 +1,27 @@
+/* 表格统一排版（全站共用）
+   目标：能放一行的内容不折行；长文本列正常换行；窄屏横向滚动而不是把列挤成竖条。
+   各页自带配色与边框，这里只补排版，不改颜色。 */
+
+table { font-variant-numeric: tabular-nums; }
+
+/* 短单元格（价格、单位、里程、天数、编号等）：不折行 */
+td.nw, th.nw { white-space: nowrap; vertical-align: middle; }
+
+/* 表头单元格垂直居中，避免右侧长表头被拉高时文字飘在顶端 */
+th { vertical-align: middle; }
+
+/* 窄屏：表格可横向滑动，单元格文字不挤压 */
+.table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 18px 0 22px;
+}
+.table-wrap > table { margin: 0; }
+.table-wrap > table td,
+.table-wrap > table th { overflow-wrap: normal; word-break: normal; }
+
+@media (max-width: 600px) {
+    .table-wrap > table { min-width: 100%; }
+    .table-wrap > table td.nw,
+    .table-wrap > table th.nw { padding-left: 14px; padding-right: 14px; }
+}
