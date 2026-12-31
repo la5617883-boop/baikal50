@@ -73,7 +73,30 @@
         .slogan { font-size: 19px; }
         .price { font-size: 26px; }
     }
-    </style>
+        /* 行程规划器表单 */
+    .plan-form{margin:14px 0 8px;display:flex;flex-direction:column;gap:14px}
+    .pf-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+    .pf-row label{font-size:12.5px;letter-spacing:1px;color:var(--ink-3);
+        min-width:76px;flex:0 0 auto}
+    .pf-opts{display:flex;gap:8px;flex-wrap:wrap}
+    .pf-opts button.pf{
+        font-family:var(--sans);font-size:12.5px;letter-spacing:.5px;
+        padding:7px 15px;border:1px solid var(--line);border-radius:100px;
+        background:transparent;color:var(--ink-2);cursor:pointer;
+        transition:border-color .2s,background .2s,color .2s}
+    .pf-opts button.pf:hover{border-color:var(--ink-3)}
+    .pf-opts button.pf.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+    .pf-result{margin-top:6px;padding:14px 16px;border-left:2px solid var(--ink);
+        background:var(--card);font-size:13px;line-height:1.9;color:var(--ink-2)}
+    .pf-result b{color:var(--ink);font-weight:600}
+    @media (max-width:600px){
+        .pf-row{gap:8px}
+        .pf-row label{min-width:100%;font-size:12px}
+        .pf-opts button.pf{font-size:12px;padding:6px 12px}
+        .pf-result{font-size:12.5px;padding:12px 13px}
+    }
+
+</style>
     <link rel="stylesheet" href="/ambience.css">
     <link rel="stylesheet" href="/tables.css">
     <link rel="stylesheet" href="/typography.css">
@@ -228,6 +251,35 @@
 <li><strong>官网：</strong> <a href="https://baikal50.cn/">baikal50.cn</a>（贝加尔湖50径官方站）</li>
 </ul>
 
+<h2>行程规划器</h2>
+<p>按你的天数和体能算出分段里程、每日营地与时间窗口。</p>
+<div class="plan-form">
+  <div class="pf-row">
+    <label>走几天</label>
+    <div class="pf-opts" data-key="days">
+      <button type="button" class="pf on" data-v="3">3 天</button>
+      <button type="button" class="pf" data-v="4">4 天</button>
+    </div>
+  </div>
+  <div class="pf-row">
+    <label>重装还是轻装</label>
+    <div class="pf-opts" data-key="style">
+      <button type="button" class="pf on" data-v="heavy">重装扎营</button>
+      <button type="button" class="pf" data-v="light">轻装住屋</button>
+    </div>
+  </div>
+  <div class="pf-row">
+    <label>几个人</label>
+    <div class="pf-opts" data-key="persons">
+      <button type="button" class="pf on" data-v="1">1 人</button>
+      <button type="button" class="pf" data-v="2">2 人</button>
+      <button type="button" class="pf" data-v="4">3–4 人</button>
+      <button type="button" class="pf" data-v="6">5–6 人</button>
+    </div>
+  </div>
+  <div class="pf-result" id="pfResult"></div>
+</div>
+<p class="small">完整版还能按月份、体能、许可算出时间窗口 → <a class="inline" href="/planner.html">打开行程规划器；</a>两条线怎么选（大径 45.8 公里三天 vs 单日线 17.79 公里一天）见 <a class="inline" href="/best-route.html">路线怎么选；</a>难度（45.8 公里、爬升 2,432 米、哪天最累）见 <a class="inline" href="/difficulty.html">难度详版；</a>逐月气温、降水、蚊虫与开放情况见 <a class="inline" href="/season-detail.html">月份选择详版；</a>出发前要办的许可、取水点、无信号段与防熊防蜱见 <a class="inline" href="/notes.html">徒步注意事项；</a>整趟费用逐项拆解见 <a class="inline" href="/cost-detail.html">费用清单；</a>晚上睡哪（17 处营地的容量、2026 营地收费与大卡季利内角住宿）见 <a class="inline" href="/stay-detail.html">住宿与营地详版；</a>沿途两段侏罗纪砾岩崖壁与大科特老金矿按公里数排见 <a class="inline" href="/views-detail.html">沿途看点详版；</a>冬天（12 月–次年 2 月）能不能走、冰情到哪一步、白昼剩几小时见 <a class="inline" href="/winter-detail.html">冬季详版</a>。</p>
 <h2>相关</h2>
 <ul>
 <li><a class="inline" href="/route.html">路线详情</a>——分段说明、营地、风险点</li>
@@ -247,6 +299,49 @@
 <a href="/">首页</a> · <a href="/route.html">路线</a> · <a href="/guide.html">攻略</a> · <a href="/permit.html">许可</a></p>
 </footer>
 </div>
+<script>
+(function(){
+  var form = document.querySelector('.plan-form');
+  if(!form) return;
+  var state = {days:'3', style:'heavy', persons:'1'};
+
+  var DATA = {
+    '3-heavy': {km:'16 + 18 + 16', total:'约 50 公里',
+      camps:'黑谷营地 / 大卡季利内角 2 号营地（自带帐篷）'},
+    '3-light': {km:'19 + 14 + 17', total:'约 50 公里',
+      camps:'大科特村（床位）/ 卡季利内哨所（简易床位）'},
+    '4-heavy': {km:'16 + 8 + 9 + 17', total:'约 50 公里',
+      camps:'黑谷 / 大科特 / 大卡季利内角（自带帐篷）'},
+    '4-light': {km:'16 + 8 + 9 + 17', total:'约 50 公里',
+      camps:'大科特 / 大卡季利内角（床位为主）'}
+  };
+  var PRICE = {'1':[1200,1200],'2':[1200,1200],'4':[1400,1400],'6':[1550,1550]};
+
+  function render(){
+    var key = state.days + '-' + state.style;
+    var d = DATA[key] || DATA['3-heavy'];
+    var pr = PRICE[state.persons] || PRICE['1'];
+    var personTxt = {'1':'1 人','2':'2 人','4':'3–4 人','6':'5–6 人'}[state.persons];
+    document.getElementById('pfResult').innerHTML =
+      '<b>' + d.total + '</b>　分段 ' + d.km + ' 公里<br>' +
+      '过夜：' + d.camps + '<br>' +
+      '人数 ' + personTxt + '　服务包 <b>' + pr[0].toLocaleString() + ' 元 / 团起</b>';
+  }
+
+  form.querySelectorAll('.pf-opts').forEach(function(group){
+    var k = group.getAttribute('data-key');
+    group.querySelectorAll('button.pf').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        group.querySelectorAll('button.pf').forEach(function(b){ b.classList.remove('on'); });
+        btn.classList.add('on');
+        state[k] = btn.getAttribute('data-v');
+        render();
+      });
+    });
+  });
+  render();
+})();
+</script>
     <script src="/ambience.js" defer></script>
 </body>
 </html>
