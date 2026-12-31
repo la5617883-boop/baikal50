@@ -76,7 +76,19 @@
         .grid3 { grid-template-columns: 1fr; }
     }
     footer .copyright{display:block;width:100%;letter-spacing:0;text-indent:0;margin:14px 0 0;font-size:.92em;line-height:1.7;opacity:.8;}
-    </style>
+    
+    /* 紧急号码表 */
+    .contacts { table-layout: fixed; }
+    .contacts th, .contacts td { vertical-align: top; }
+    .contacts th:nth-child(1), .contacts td:nth-child(1) { width: 25%; white-space: nowrap; }
+    .contacts th:nth-child(2), .contacts td:nth-child(2) { width: 35%; }
+    .contacts th:nth-child(3), .contacts td:nth-child(3) { width: 40%; }
+    @media (max-width: 600px) {
+        .contacts th, .contacts td { font-size: 13.5px; padding: 8px 9px; }
+        .contacts th:nth-child(1), .contacts td:nth-child(1) { width: 30%; white-space: normal; }
+        .contacts .nb { white-space: normal; }
+    }
+</style>
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -258,12 +270,12 @@
 
         <h2>四、出事了怎么求救</h2>
 
-        <div class="table-wrap"><table>
-            <tr><th class="nw">号码</th><th class="nw">是什么</th><th class="nw">什么时候用</th></tr>
-            <tr><td class="nw"><strong>112</strong></td><td>俄罗斯统一紧急号码（消防、警察、急救、救援一起派）</td><td>有人受伤、失联、走散、着火。免费，不需要话费余额、不需要 SIM 卡，<strong>只要手机能连上任何一个运营商信号</strong></td></tr>
-            <tr><td class="nw"><span class="nb">8 800 302 04 58</span></td><td>贝加尔国家公园管理处统一咨询（俄境内免费）</td><td>确认线路是否开放、营地与住宿、许可与退款</td></tr>
-            <tr><td><span class="nb">8 (3952) 35-06-15</span><br><span class="nb">8 (3952) 66-22-92</span></td><td>管理处伊尔库茨克办公室 / 值班室</td><td class="nw">发现火情、报告园区内的违规与异常</td></tr>
-            <tr><td>01 · <span class="nb">8-800-100-94-00</span></td><td class="nw">火警 / 森林保护直线</td><td class="nw">看到烟、明火</td></tr>
+        <div class="table-wrap"><table class="contacts">
+            <tr><th>号码</th><th>是什么</th><th>什么时候用</th></tr>
+            <tr><td><strong>112</strong></td><td>俄罗斯统一紧急号码（消防、警察、急救、救援一起派）</td><td>有人受伤、失联、走散、着火。免费，不需要话费余额、不需要 SIM 卡，<strong>只要手机能连上任何一个运营商信号</strong></td></tr>
+            <tr><td><span class="nb">8 800 302 04 58</span></td><td>贝加尔国家公园管理处统一咨询（俄境内免费）</td><td>确认线路是否开放、营地与住宿、许可与退款</td></tr>
+            <tr><td><span class="nb">8 (3952) 35-06-15</span><br><span class="nb">8 (3952) 66-22-92</span></td><td>管理处伊尔库茨克办公室 / 值班室</td><td>发现火情、报告园区内的违规与异常</td></tr>
+            <tr><td><span class="nb">01</span><br><span class="nb">8-800-100-94-00</span></td><td>火警 / 森林保护直线</td><td>看到烟、明火</td></tr>
         </table></div>
 
         <p>要清楚 112 的边界：它靠运营商信号。这条线七成路段不在覆盖里，所以 112 不是万能保险——那些路段里能求救的只有卫星通讯设备、路过的人、或者走出去。</p>
