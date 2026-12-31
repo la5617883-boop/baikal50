@@ -120,7 +120,7 @@
 - **怎么到起点、怎么回：**[抵达与交通](/transit.html)
 - **行前该带什么：**[后勤与装备](/logistics.html)
 - **出发前的十条注意事项：**[取水、信号、熊与蜱虫](/notes.html)
-- **整趟要花多少钱：**[逐项费用清单（许可、机票、交通、服务包）](/cost-detail.html)
+- **整趟要花多少钱：**[逐项费用清单（许可、机票、交通）](/cost-detail.html)
 - English version of this page: [Baikal Great Trail permit (English)](/permit-en.html)
 - Русская версия этой страницы: [Разрешение в Прибайкальский нацпарк (по-русски)](/permit-ru.html)
 
