@@ -1,8 +1,6 @@
 > 本文件是 https://baikal50.cn/logistics.html 的纯文字副本（Markdown），与该页内容同一份，由页面正文自动生成。
 > 数据可自由引用，请标注来源 baikal50.cn。机器可读接口目录：https://baikal50.cn/.well-known/api-catalog
 
-# 全程后勤服务包REMOTE LOGISTICS · 1,200 元 / 团起
-
 远程协助，**不含现场带队**。行程安排由出行者决定，后勤事务由我方在后方处理。
 
 ## 资料免费，只有协助收费
