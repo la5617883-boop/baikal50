@@ -5,7 +5,7 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>留言簿 | 贝加尔湖50径 · 利斯特维扬卡→大戈洛</title>
-    <meta name="description" content="贝加尔湖50径的留言簿：走过这条路的朋友留下的感触与体会，不论好坏都收录；另有路线实测记录。愿意公开的才登，原话不改写，注明日期与完成情况。">
+    <meta name="description" content="贝加尔湖50径的留言簿：走过这条路的朋友留下的感触与体会，不论好坏都收录；留言无需审核，发布即显示。">
     <meta name="keywords" content="贝加尔湖50径留言簿,贝加尔湖徒步留言,贝加尔湖徒步感受,利斯特维扬卡大戈洛,贝加尔湖西岸徒步记录,大贝加尔径">
     <meta name="author" content="怪咖叔">
     <link rel="author" href="https://baikal50.cn/about.html">
@@ -23,7 +23,7 @@
       "@type": "WebPage",
       "@id": "https://baikal50.cn/reviews.html",
       "name": "留言簿｜贝加尔湖50径",
-      "description": "走过这条路的朋友留下的感触与体会，不论好坏都收录；含路线实测记录。",
+      "description": "走过这条路的朋友留下的感触与体会，不论好坏都收录；留言无需审核，发布即显示。",
       "inLanguage": "zh-CN",
       "isPartOf": { "@type": "WebSite", "@id": "https://baikal50.cn/", "name": "贝加尔湖50径" },
       "about": {
@@ -71,6 +71,29 @@
     .fb .sign { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-3); display: flex; justify-content: space-between; gap: 12px; }
     .fb .sign .who { color: var(--ink-2); }
     .empty { border: 1px dashed var(--line); padding: 26px 24px; text-align: center; color: var(--ink-3); font-size: 14px; }
+
+    /* 留言 */
+    .cmt { margin: 18px 0 8px; }
+    .cmt-list:empty { display: none; }
+    .cmt-empty { color: var(--ink-3); font-size: 13.5px; margin: 0 0 12px; }
+    .cmt-item { padding: 14px 0; border-bottom: 1px dashed var(--line); }
+    .cmt-item:first-child { padding-top: 0; }
+    .cmt-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; }
+    .cmt-head b { color: var(--ink); font-weight: 600; font-size: 14px; }
+    .cmt-item p { font-size: 15px; line-height: 1.95; color: var(--ink-2); margin: 0; }
+    .cmt-form { margin-top: 14px; }
+    .cmt-body { width: 100%; box-sizing: border-box; font-family: inherit; font-size: 14.5px;
+        padding: 12px 14px; border: 1px solid var(--line); border-radius: 3px;
+        background: var(--card); color: var(--ink); resize: vertical; line-height: 1.85; }
+    .cmt-body:focus { outline: none; border-color: var(--ink-3); }
+    .cmt-bar { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+    .cmt-bar button { font-family: inherit; font-size: 14px; color: #fbfbf9; background: var(--ink);
+        border: 1px solid var(--ink); padding: 9px 22px; cursor: pointer; letter-spacing: 2px; }
+    .cmt-bar button:disabled { opacity: .5; cursor: default; }
+    .cmt-msg { font-size: 13px; color: var(--ink-3); }
+    .cmt-msg.err { color: #b04a45; }
+    .cmt-msg.ok { color: #2f8f6b; }
+    .cmt-note { font-size: 13px; color: var(--ink-3); margin: 12px 0 0; line-height: 1.8; }
     .rule { font-size: 14.5px; color: var(--ink-2); }
     .rule li { margin-bottom: 10px; }
     ul { margin: 0 0 16px 0; padding-left: 1.3em; }
@@ -98,42 +121,22 @@
             <span class="sub">希望每位走过的朋友留下感触和体会</span>
         </h1>
 
-        <p class="def">这里放两类内容：<strong>我自己走完的实测记录，</strong>和<strong>走过这条路的朋友留下的感触与体会</strong>。<br>
-        每条都注明日期、走法与完成情况；愿意公开的才放，原话不改写。不论说好说坏都收录——删掉差的部分，留下的就不算真实记录了。</p>
+        <h2>留言</h2>
 
-        <h2>实测与留言</h2>
-
-        <article class="fb">
-            <div class="meta">
-                <span><b>2026 年 5 月</b></span><span class="sep">·</span>
-                <span>全程 利斯特维扬卡—大戈洛</span><span class="sep">·</span>
-                <span>3 天走完</span><span class="sep">·</span>
-                <span>45.8 公里（路书口径 50 公里）</span>
-            </div>
-            <div class="quote">第三天连续过了六条沟，每一条都是先下到溪口、再过溪、再爬回崖边。爬到第四次要抬腿的时候，脑子里已经没有风景了，只剩下坡还剩几米。走完在船上回头看那段崖线，才知道自己刚才在什么上面走。</div>
-            <div class="sign">
-                <span class="who">怪咖叔 · 路线实测</span>
-                <span>本人记录</span>
-            </div>
-        </article>
-
-        <div class="empty">
-            还没有公开的留言。<br>
-            走过这条路的朋友写下的感触与体会，会陆续加在这里。
+        <div class="cmt" data-target="guestbook">
+            <div class="cmt-list" aria-live="polite"></div>
+            <form class="cmt-form" novalidate>
+                <textarea class="cmt-body" maxlength="600" rows="4" required placeholder="写一句你走过这条线的感触，发布后直接显示在本页。"></textarea>
+                <div class="cmt-bar">
+                    <button type="submit">发布留言</button>
+                    <span class="cmt-msg"></span>
+                </div>
+            </form>
+            <p class="cmt-note">无需注册、无需审核，发布即显示；好话坏话都照登，写的时候别带手机号、护照号这类个人信息。</p>
         </div>
-
-        <h2>我们怎么处理留言</h2>
-        <ul class="rule">
-            <li><strong>先问再发。</strong>愿意公开的才放上来；不愿意公开的只用来改我们的数据。</li>
-            <li><strong>不改原意。</strong>只做节选和错字修正，不美化、不合并、不拼接。</li>
-            <li><strong>脱敏到人不认得。</strong>不写全名、不写住哪家住宿、照片里不出现人脸。</li>
-            <li><strong>好坏都收。</strong>不论说好说坏，只要是自己走过这条线的真实感触，都可以放上来。</li>
-            <li><strong>不给好评返现。</strong>不为评价打折、不送东西。</li>
-        </ul>
 
         <h2>留言同时用来改数据</h2>
         <p>每一条留言除了公开，还会进我们的线路数据核对：营地还能不能扎、哪条沟雨后涨水、船班有没有变、时刻表准不准。<strong>走过的人看到的变化，比我们一年去一次看得多。</strong></p>
-        <p class="lead">走过这条线的朋友，愿意留两句的，直接发微信给我们就行，一句话也收。</p>
 
         <div class="note">
             想先看这条线怎么走、要几天、什么季节合适 → <a class="inline" href="/route.html">路线与日程</a><br>
@@ -149,6 +152,65 @@
     </footer>
 
 </div>
+    <script>
+    (function () {
+      var API = "https://ai.baikal50.cn";
+      function esc(s) {
+        return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+      }
+      function fmt(ts) {
+        var d = new Date(ts), p = function (n) { return n < 10 ? "0" + n : "" + n; };
+        return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate());
+      }
+      document.querySelectorAll(".cmt").forEach(function (box) {
+        var target = box.getAttribute("data-target");
+        var list = box.querySelector(".cmt-list");
+        var form = box.querySelector(".cmt-form");
+        var msg = box.querySelector(".cmt-msg");
+        var btn = form.querySelector("button");
+        function render(items) {
+          if (!items.length) {
+            list.innerHTML = '<p class="cmt-empty">还没有留言。走过这条路的朋友，都可以在这里留下一句。</p>';
+            return;
+          }
+          list.innerHTML = items.map(function (c) {
+            var who = (c.name && c.name !== "一位朋友") ? '<b>' + esc(c.name) + '</b>' : '';
+            return '<div class="cmt-item"><div class="cmt-head">' + who +
+              '<span>' + fmt(c.ts) + '</span></div><p>' +
+              esc(c.body).replace(/\n/g, "<br>") + '</p></div>';
+          }).join("");
+        }
+        function load() {
+          fetch(API + "/api/comments?target=" + encodeURIComponent(target))
+            .then(function (r) { return r.json(); })
+            .then(function (d) { render(d.comments || []); })
+            .catch(function () { list.innerHTML = '<p class="cmt-empty">留言暂时读不出来，稍后刷新试试。</p>'; });
+        }
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var body = box.querySelector(".cmt-body").value.trim();
+          if (body.length < 4) { msg.textContent = "至少写几个字。"; msg.className = "cmt-msg err"; return; }
+          msg.textContent = "发送中…"; msg.className = "cmt-msg"; btn.disabled = true;
+          fetch(API + "/api/comment", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ target: target, name: "", body: body })
+          }).then(function (r) { return r.json(); }).then(function (d) {
+            btn.disabled = false;
+            if (d.error) { msg.textContent = d.error; msg.className = "cmt-msg err"; return; }
+            msg.textContent = "已发布"; msg.className = "cmt-msg ok";
+            box.querySelector(".cmt-body").value = "";
+            load();
+          }).catch(function () {
+            btn.disabled = false;
+            msg.textContent = "网络不通，稍后再试。"; msg.className = "cmt-msg err";
+          });
+        });
+        load();
+      });
+    })();
+    </script>
     <script src="/ambience.js" defer></script>
 </body>
 </html>
