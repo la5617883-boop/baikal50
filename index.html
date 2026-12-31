@@ -261,6 +261,20 @@
     tr:last-child td { border-bottom: none; }
     tbody tr:hover { background: #f4f4f1; }
 
+    /* 首页总览表：卡片化 */
+    .table-wrap.kv{ border:1px solid var(--line); border-radius:12px; background:var(--card); margin:16px 0 10px; overflow:hidden; }
+    .table-wrap.kv > table{ margin:0; box-shadow:none; background:transparent; font-size:14.5px; }
+    .table-wrap.kv td{ padding:11px 16px; border-bottom:1px solid var(--line); line-height:1.6; }
+    .table-wrap.kv tr:last-child td{ border-bottom:0; }
+    .table-wrap.kv td:first-child{ width:1%; padding-right:2px; }
+    .table-wrap.kv td:first-child strong{ font-weight:500; font-size:12.5px; letter-spacing:1px; color:var(--ink-3); }
+    .table-wrap.kv td:last-child{ color:var(--ink); }
+    .table-wrap.kv tbody tr:hover{ background:transparent; }
+    @media (max-width:600px){
+        .table-wrap.kv td{ padding:10px 12px; font-size:13.5px; }
+        .table-wrap.kv td:first-child strong{ font-size:11.5px; letter-spacing:.5px; }
+    }
+
     /* 图片 */
     section img, .content img {
         max-width: 100%;
@@ -879,7 +893,7 @@ var _hmt = _hmt || [];
 <p class="lede"><strong>贝加尔湖50径（也叫贝加尔湖西岸50公里重装徒步），是俄方官方名称 Great Baikal Trail（大贝加尔径、大贝加尔步道、大贝加尔湖步道、贝加尔湖小径，简称 GBT）中最经典的一段，一条总长约50公里的重装徒步线路。</strong></p>
 <p class="small">站内定期维护更新，所有资料免费公开，需要协助见<a class="inline" href="/logistics.html">服务说明</a>。</p>
 <hr />
-<div class="table-wrap"><table>
+<div class="table-wrap kv"><table>
 <tbody>
 <tr>
 <td class="nw"><strong>起终点</strong></td>
