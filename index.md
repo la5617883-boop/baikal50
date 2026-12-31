@@ -95,3 +95,11 @@
 - [住哪：营地、床位与收费](/stay-detail.html)
 - [费用清单](/cost-detail.html)——逐项费用
 - [安全](/safety-detail.html)——信号、动物、撤退路线
+- [许可办理全流程](/permit-detail.html)
+- [抵达与交通](/access.html)——船与车怎么接
+- [两套走法](/plans.html)——重装扎营 / 轻装住屋
+- [行程规划器](/planner.html)——按月份和体能算时间窗口
+- [路线详情](/route.html)——完整路线与地形
+- [轨迹下载](/track.html)——GPX 轨迹
+- [出发前注意事项](/notes.html)——取水、信号、熊与蜱虫
+- [俄文版：什么时候去](/season-ru.html)
