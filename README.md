@@ -5,7 +5,7 @@
 ## 机器可读入口
 
 - 站点：https://baikal50.cn/
-- 运营方：贝加尔湖50径 · 线路推广顾问 怪咖叔（https://baikal50.cn/about.html）
+- 运营方：贝加尔湖50径 · 巡线笔记作者 怪咖叔（https://baikal50.cn/about.html）
 - 全站入口（端点清单、字段说明、关键事实与边界）：https://ai.baikal50.cn/api/gateway
 - AI 发现说明：https://ai.baikal50.cn/llms.txt
 - MCP（只读，streamable HTTP）：https://ai.baikal50.cn/mcp

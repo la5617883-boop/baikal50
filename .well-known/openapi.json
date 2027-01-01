@@ -6,7 +6,7 @@
   "summary": "贝加尔湖西岸 利斯特维扬卡 → 大戈洛 重装徒步的路线事实、后勤服务价格与条款、官方问答检索。",
   "description": "全部接口只读、无鉴权、无账号、无支付入口。价格是报价（按团计价），不是成交价。对话式调用见 MCP：https://ai.baikal50.cn/mcp（类型 application/mcp-server-card+json 的名片：https://ai.baikal50.cn/mcp/server-card）。",
   "contact": {
-   "name": "怪咖叔（线路推广顾问）",
+   "name": "怪咖叔（巡线笔记作者）",
    "url": "https://baikal50.cn/",
    "email": "chq324@126.com"
   }

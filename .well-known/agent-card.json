@@ -1,7 +1,7 @@
 {
  "protocolVersion": "0.3.0",
  "name": "贝加尔湖50径 · 小贝",
- "description": "Logistics-only support, no guided tours and no on-site escort; all arrangements require the operator's written confirmation. 我叫小贝，是「贝加尔湖50径」这条线的 AI 替身——贝加尔湖西岸利斯特维扬卡到大戈洛那段约 50 公里的重装徒步路线。我不是人。 这条线的中文推广人是怪咖叔。他本人走过这条线，俄语可以沟通与翻译。本站只做后勤服务（行前方案、许可办理协助、住宿与交通协助预订、行前咨询与途中远程协助），不带队、不现场陪同。 我只回答线路信息与档期，不代办任何预订、不产生报价。",
+ "description": "Logistics-only support, no guided tours and no on-site escort; all arrangements require the operator's written confirmation. 我叫小贝，是「贝加尔湖50径」这条线的 AI 替身——贝加尔湖西岸利斯特维扬卡到大戈洛那段约 50 公里的重装徒步路线。我不是人。 这条线的巡线笔记作者是怪咖叔。他本人走过这条线，俄语可以沟通与翻译。本站只做后勤服务（行前方案、许可办理协助、住宿与交通协助预订、行前咨询与途中远程协助），不带队、不现场陪同。 我只回答线路信息与档期，不代办任何预订、不产生报价。",
  "url": "https://ai.baikal50.cn/api/a2a",
  "preferredTransport": "JSONRPC",
  "version": "1.1.0",
